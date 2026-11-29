@@ -9,7 +9,20 @@
     "geom:bbox":"90.41919,23.72772,90.41919,23.72772",
     "geom:latitude":23.72772,
     "geom:longitude":90.41919,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"3026",
+    "gn:asciiname":"Motijheel",
+    "gn:country_code":"BD",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13589478,
+    "gn:latitude":23.72772,
+    "gn:longitude":90.41919,
+    "gn:modification_date":"2026-02-24",
+    "gn:name":"Motijheel",
     "gn:population":202308,
+    "gn:timezone":"Asia/Dhaka",
     "iso:country":"BD",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421187803 (Dhaka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13589478: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13589478"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092714,
-    "wof:lastmodified":1795747333,
+    "wof:lastmodified":1795932363,
     "wof:name":"Motijheel",
     "wof:parent_id":421187803,
     "wof:placetype":"locality",
