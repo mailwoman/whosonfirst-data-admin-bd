@@ -29,6 +29,12 @@
     "lbl:bbox":"90.80518,23.09598,90.84518,23.13598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697215288974: \"b087e62a-a4f4-4ce5-ad1b-64d4ea18d441\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1188828
+        "gn:id":1188828,
+        "ovtr:id":"b087e62a-a4f4-4ce5-ad1b-64d4ea18d441"
     },
     "wof:country":"BD",
     "wof:geomhash":"06b76fd38a31bba790c9d4e5d78e6c85",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276494339,
-    "wof:lastmodified":1566607347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sandora",
     "wof:parent_id":421166521,
     "wof:placetype":"locality",

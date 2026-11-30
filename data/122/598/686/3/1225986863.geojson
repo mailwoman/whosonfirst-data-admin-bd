@@ -30,6 +30,12 @@
     "lbl:bbox":"90.71333,23.23,90.75333,23.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687493995624: \"d88eafeb-4b6b-4e4f-ab0b-14b1b0fe6cfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1209181
+        "gn:id":1209181,
+        "ovtr:id":"d88eafeb-4b6b-4e4f-ab0b-14b1b0fe6cfa"
     },
     "wof:country":"BD",
     "wof:geomhash":"4f70d5bf7c3dc3ee00b69eb53adea4d5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225986863,
-    "wof:lastmodified":1566610587,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bharangar Char",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

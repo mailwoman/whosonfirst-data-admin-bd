@@ -29,6 +29,12 @@
     "lbl:bbox":"91.99105,22.19132,92.03105,22.23132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700993357830: \"2e73ca41-120e-4013-832b-60a759299c68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6416404
+        "gn:id":6416404,
+        "ovtr:id":"2e73ca41-120e-4013-832b-60a759299c68"
     },
     "wof:country":"BD",
     "wof:geomhash":"f2ad9b7571f5f22cd2248d29b282be16",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343509799,
-    "wof:lastmodified":1566606519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chandanais",
     "wof:parent_id":421201541,
     "wof:placetype":"locality",

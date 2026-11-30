@@ -13,6 +13,12 @@
     "lbl:bbox":"91.33787,24.49863,91.37787,24.53863",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8946679466260: \"db3f1235-2a1a-4a14-98e3-78457a4e76c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
@@ -50,6 +56,7 @@
     "wof:concordances":{
         "gn:id":1185274,
         "gp:id":1914994,
+        "ovtr:id":"db3f1235-2a1a-4a14-98e3-78457a4e76c9",
         "qs_pg:id":130913
     },
     "wof:country":"BD",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":421167305,
-    "wof:lastmodified":1566609371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baniyachung",
     "wof:parent_id":421176045,
     "wof:placetype":"locality",

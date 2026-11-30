@@ -29,6 +29,12 @@
     "lbl:bbox":"91.08621,23.58168,91.12621,23.62168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499080303112: \"ce10b939-92bb-45eb-ac23-985e44889eae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1188201
+        "gn:id":1188201,
+        "ovtr:id":"ce10b939-92bb-45eb-ac23-985e44889eae"
     },
     "wof:country":"BD",
     "wof:geomhash":"a12a56cb75d225824cc2d1c8b28e171c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242619693,
-    "wof:lastmodified":1566609579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahebabad",
     "wof:parent_id":421187801,
     "wof:placetype":"locality",

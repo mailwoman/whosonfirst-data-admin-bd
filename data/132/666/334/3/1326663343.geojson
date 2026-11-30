@@ -29,6 +29,12 @@
     "lbl:bbox":"90.18858,23.0236,90.22858,23.0636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340296905376: \"cf737f64-0c81-4da3-857f-02cbe44a56e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210076
+        "gn:id":1210076,
+        "ovtr:id":"cf737f64-0c81-4da3-857f-02cbe44a56e2"
     },
     "wof:country":"BD",
     "wof:geomhash":"ff5b1543528c961af8c668b691ff6e1d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326663343,
-    "wof:lastmodified":1566606021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barthi",
     "wof:parent_id":421187745,
     "wof:placetype":"locality",

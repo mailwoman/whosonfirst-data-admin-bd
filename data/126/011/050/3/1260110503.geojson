@@ -29,6 +29,12 @@
     "lbl:bbox":"90.89755,25.01679,90.93755,25.05679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787205850648: \"dcb4d768-6600-4692-95ab-00e23e24aaee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210118
+        "gn:id":1210118,
+        "ovtr:id":"dcb4d768-6600-4692-95ab-00e23e24aaee"
     },
     "wof:country":"BD",
     "wof:geomhash":"3f5b951ad6c75dbaca8eb75946eedc07",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260110503,
-    "wof:lastmodified":1566608599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barkhapan",
     "wof:parent_id":421200811,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.28954,23.62353,89.32954,23.66353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687868856405: \"cb6a46d4-c39f-460a-aba0-074ca65d7b19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1205290
+        "gn:id":1205290,
+        "ovtr:id":"cb6a46d4-c39f-460a-aba0-074ca65d7b19"
     },
     "wof:country":"BD",
     "wof:geomhash":"ef151c7da93484be61a1d00e33cca1ea",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309745297,
-    "wof:lastmodified":1566609338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dalilpur",
     "wof:parent_id":1108694679,
     "wof:placetype":"locality",

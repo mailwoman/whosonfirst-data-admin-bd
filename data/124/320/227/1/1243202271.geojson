@@ -29,6 +29,12 @@
     "lbl:bbox":"90.20577,23.14907,90.24577,23.18907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961569231064: \"bcd65660-510c-49fc-be3d-2f4dd73cd7fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1196744
+        "gn:id":1196744,
+        "ovtr:id":"bcd65660-510c-49fc-be3d-2f4dd73cd7fc"
     },
     "wof:country":"BD",
     "wof:geomhash":"6e2ae730e3051f68ddbc9ec469eb880c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243202271,
-    "wof:lastmodified":1566609827,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulpaddi",
     "wof:parent_id":421183929,
     "wof:placetype":"locality",

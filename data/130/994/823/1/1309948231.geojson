@@ -29,6 +29,12 @@
     "lbl:bbox":"90.97668,23.23499,91.01668,23.27499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915085640687: \"50de9b39-85cd-4321-a9b2-25c1a647e14d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210697
+        "gn:id":1210697,
+        "ovtr:id":"50de9b39-85cd-4321-a9b2-25c1a647e14d"
     },
     "wof:country":"BD",
     "wof:geomhash":"8f4a47ff533a9b77e1916864a23c9309",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309948231,
-    "wof:lastmodified":1566609315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bara Bhawanipur",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

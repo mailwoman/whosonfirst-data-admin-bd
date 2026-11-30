@@ -29,6 +29,12 @@
     "lbl:bbox":"89.65092,25.97956,89.69092,26.01956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128026386333: \"e93ba490-3bd5-4500-8652-cd6b87598555\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8537472
+        "gn:id":8537472,
+        "ovtr:id":"e93ba490-3bd5-4500-8652-cd6b87598555"
     },
     "wof:country":"BD",
     "wof:geomhash":"74d754165c8b011c6ddd015f67fad81f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276482457,
-    "wof:lastmodified":1566607510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santashpur",
     "wof:parent_id":1108694685,
     "wof:placetype":"locality",

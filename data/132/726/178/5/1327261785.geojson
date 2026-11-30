@@ -29,6 +29,12 @@
     "lbl:bbox":"89.69436,22.5449,89.73436,22.5849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001400474674: \"07f0f7e8-d6b1-4b8e-8459-903dacaa3486\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210841
+        "gn:id":1210841,
+        "ovtr:id":"07f0f7e8-d6b1-4b8e-8459-903dacaa3486"
     },
     "wof:country":"BD",
     "wof:geomhash":"01600bbec7d60e2d447caa1af611578d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327261785,
-    "wof:lastmodified":1566606200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banstali",
     "wof:parent_id":421187747,
     "wof:placetype":"locality",

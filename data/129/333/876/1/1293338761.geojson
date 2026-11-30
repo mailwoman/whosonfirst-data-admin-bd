@@ -29,6 +29,12 @@
     "lbl:bbox":"90.84281,23.49146,90.88281,23.53146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931938394302: \"22f7fb67-6fa6-4feb-b10b-7e8b007a96e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1203423
+        "gn:id":1203423,
+        "ovtr:id":"22f7fb67-6fa6-4feb-b10b-7e8b007a96e2"
     },
     "wof:country":"BD",
     "wof:geomhash":"c1fd27620bab4e24283c4299776634d0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293338761,
-    "wof:lastmodified":1566606977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elliotganj",
     "wof:parent_id":421187801,
     "wof:placetype":"locality",

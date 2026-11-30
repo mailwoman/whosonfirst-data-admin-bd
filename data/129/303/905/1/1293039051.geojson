@@ -29,6 +29,12 @@
     "lbl:bbox":"90.66863,23.22601,90.70863,23.26601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984768797643: \"0369f1ba-091c-4b4b-becf-b76b6da0ef59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1187927
+        "gn:id":1187927,
+        "ovtr:id":"0369f1ba-091c-4b4b-becf-b76b6da0ef59"
     },
     "wof:country":"BD",
     "wof:geomhash":"b020d176a78a33259fc62ca26fb03acf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293039051,
-    "wof:lastmodified":1566606914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silandia",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

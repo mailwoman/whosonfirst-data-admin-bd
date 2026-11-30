@@ -29,6 +29,12 @@
     "lbl:bbox":"90.68775,23.32754,90.72775,23.36754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491862505333: \"0aa3a14e-f82e-4142-b88a-3c893cd19d01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1185278
+        "gn:id":1185278,
+        "ovtr:id":"0aa3a14e-f82e-4142-b88a-3c893cd19d01"
     },
     "wof:country":"BD",
     "wof:geomhash":"88855432be5aaba5c53498b26ad0e08b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193210459,
-    "wof:lastmodified":1566608456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matlab Bazar",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

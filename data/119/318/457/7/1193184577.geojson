@@ -29,6 +29,12 @@
     "lbl:bbox":"90.63669,23.19228,90.67669,23.23228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246745194748: \"37b8981d-f0c2-4a5e-8f63-cd3fde68e7cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210272
+        "gn:id":1210272,
+        "ovtr:id":"37b8981d-f0c2-4a5e-8f63-cd3fde68e7cc"
     },
     "wof:country":"BD",
     "wof:geomhash":"bf20099d8cbf41da9d0ab3d8d6f5cdda",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193184577,
-    "wof:lastmodified":1566608392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ragunathpur",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

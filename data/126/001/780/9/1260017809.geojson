@@ -29,6 +29,12 @@
     "lbl:bbox":"90.76132,23.32556,90.80132,23.36556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263489313381: \"e87cd733-3195-46df-943a-97908d97640a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1199721
+        "gn:id":1199721,
+        "ovtr:id":"e87cd733-3195-46df-943a-97908d97640a"
     },
     "wof:country":"BD",
     "wof:geomhash":"2d94e4db3fe5bf2f7fc502958295e308",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260017809,
-    "wof:lastmodified":1566608554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jugichapar",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

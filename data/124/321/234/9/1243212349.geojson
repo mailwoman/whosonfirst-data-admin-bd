@@ -29,6 +29,12 @@
     "lbl:bbox":"90.5919,23.41311,90.6319,23.45311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849856436693: \"b03f8c4f-022e-43b3-a618-4425ba5ba98c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1191370
+        "gn:id":1191370,
+        "ovtr:id":"b03f8c4f-022e-43b3-a618-4425ba5ba98c"
     },
     "wof:country":"BD",
     "wof:geomhash":"fdbb80f5517974dd9232f5279216423a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243212349,
-    "wof:lastmodified":1566609935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palalokdi",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

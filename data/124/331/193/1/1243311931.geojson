@@ -30,6 +30,12 @@
     "lbl:bbox":"90.66333,23.39667,90.70333,23.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108074090423: \"b0fe9396-bf32-4ecb-a0cb-08057e47e377\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1195101
+        "gn:id":1195101,
+        "ovtr:id":"b0fe9396-bf32-4ecb-a0cb-08057e47e377"
     },
     "wof:country":"BD",
     "wof:geomhash":"9c8d1fee8047211781962ac25a95d8da",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243311931,
-    "wof:lastmodified":1566609459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mamrezkandi",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

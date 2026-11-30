@@ -29,6 +29,12 @@
     "lbl:bbox":"88.54476,25.56438,88.58476,25.60438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529351062912: \"58b2660d-bbd3-4a1b-aa85-e9403fd4f4a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7488223
+        "gn:id":7488223,
+        "ovtr:id":"58b2660d-bbd3-4a1b-aa85-e9403fd4f4a8"
     },
     "wof:country":"BD",
     "wof:geomhash":"9d3a645ebabd291848481700d42a45d5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326867373,
-    "wof:lastmodified":1566605924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polashbari",
     "wof:parent_id":1108694671,
     "wof:placetype":"locality",

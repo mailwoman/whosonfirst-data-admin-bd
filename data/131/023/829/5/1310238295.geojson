@@ -29,6 +29,12 @@
     "lbl:bbox":"88.62329,23.68864,88.66329,23.72864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338487536675: \"69f67847-31da-4d6d-9653-0fae3cb6bd21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1212385
+        "gn:id":1212385,
+        "ovtr:id":"69f67847-31da-4d6d-9653-0fae3cb6bd21"
     },
     "wof:country":"BD",
     "wof:geomhash":"8bcfb63ff2b5cdb015dfaba4249667ba",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310238295,
-    "wof:lastmodified":1566608696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asrafpur",
     "wof:parent_id":421191661,
     "wof:placetype":"locality",

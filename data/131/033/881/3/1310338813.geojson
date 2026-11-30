@@ -29,6 +29,12 @@
     "lbl:bbox":"90.54148,24.09404,90.58148,24.13404",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441974601295: \"ef56184b-7e5b-4b41-9de4-af78707b4d34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8430421
+        "gn:id":8430421,
+        "ovtr:id":"ef56184b-7e5b-4b41-9de4-af78707b4d34"
     },
     "wof:country":"BD",
     "wof:geomhash":"6782da2505023134f5ec5e249363a296",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310338813,
-    "wof:lastmodified":1566608998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapasia",
     "wof:parent_id":421203493,
     "wof:placetype":"locality",

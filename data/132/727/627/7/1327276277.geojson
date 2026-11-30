@@ -29,6 +29,12 @@
     "lbl:bbox":"92.03584,21.24029,92.07584,21.28029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721972434768: \"d7563310-1e8f-4a0f-a741-567a32d2d3e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1192888
+        "gn:id":1192888,
+        "ovtr:id":"d7563310-1e8f-4a0f-a741-567a32d2d3e1"
     },
     "wof:country":"BD",
     "wof:geomhash":"9a5df888bd380961ad3f12d30e25e196",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327276277,
-    "wof:lastmodified":1566606239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nidania",
     "wof:parent_id":421205057,
     "wof:placetype":"locality",

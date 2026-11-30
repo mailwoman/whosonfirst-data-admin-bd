@@ -29,6 +29,12 @@
     "lbl:bbox":"89.37419,24.80581,89.41419,24.84581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609614731218: \"71ed6e15-eff4-4662-9483-136d4cf72311\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1204543
+        "gn:id":1204543,
+        "ovtr:id":"71ed6e15-eff4-4662-9483-136d4cf72311"
     },
     "wof:country":"BD",
     "wof:geomhash":"d7e65c99020cf7af58fa257b67ab1287",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260320209,
-    "wof:lastmodified":1566608655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhakunta",
     "wof:parent_id":421187793,
     "wof:placetype":"locality",

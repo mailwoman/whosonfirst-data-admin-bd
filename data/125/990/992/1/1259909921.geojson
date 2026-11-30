@@ -29,6 +29,12 @@
     "lbl:bbox":"90.70651,24.17429,90.74651,24.21429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086636743007: \"b77a0558-239d-46c3-81ef-8a619c776bd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1207598
+        "gn:id":1207598,
+        "ovtr:id":"b77a0558-239d-46c3-81ef-8a619c776bd3"
     },
     "wof:country":"BD",
     "wof:geomhash":"1c3e79dd1f7e7380da9700ddb508b1a9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259909921,
-    "wof:lastmodified":1566609998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalak Char",
     "wof:parent_id":421169707,
     "wof:placetype":"locality",

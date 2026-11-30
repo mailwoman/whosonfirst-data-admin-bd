@@ -29,6 +29,12 @@
     "lbl:bbox":"90.86735,23.24957,90.90735,23.28957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116532807448: \"92bfefbd-7f49-4af0-bc7b-0b05c1c1302f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1201635
+        "gn:id":1201635,
+        "ovtr:id":"92bfefbd-7f49-4af0-bc7b-0b05c1c1302f"
     },
     "wof:country":"BD",
     "wof:geomhash":"8ced8f4df939e6e66493155dfffd1596",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326972373,
-    "wof:lastmodified":1566606158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hanriain",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

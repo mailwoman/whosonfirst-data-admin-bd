@@ -29,6 +29,12 @@
     "lbl:bbox":"92.27294,20.83616,92.31294,20.87616",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212064713910: \"d68c034d-f03f-41ba-9455-2ee0612f509a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7476240
+        "gn:id":7476240,
+        "ovtr:id":"d68c034d-f03f-41ba-9455-2ee0612f509a"
     },
     "wof:country":"BD",
     "wof:geomhash":"ecbd73217b5139010107050de8fe1c5b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276483237,
-    "wof:lastmodified":1566607516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dailpara",
     "wof:parent_id":421205057,
     "wof:placetype":"locality",

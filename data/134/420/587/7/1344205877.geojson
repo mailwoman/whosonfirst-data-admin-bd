@@ -29,6 +29,12 @@
     "lbl:bbox":"90.72636,23.13233,90.76636,23.17233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495627378770: \"cdcac64c-f787-49bc-a43c-d7b3217eb0d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1197917
+        "gn:id":1197917,
+        "ovtr:id":"cdcac64c-f787-49bc-a43c-d7b3217eb0d3"
     },
     "wof:country":"BD",
     "wof:geomhash":"89e62e617266ef6a6292712222e07268",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344205877,
-    "wof:lastmodified":1566606574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keorachar",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

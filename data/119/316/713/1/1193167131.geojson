@@ -29,6 +29,12 @@
     "lbl:bbox":"89.48751,25.83129,89.52751,25.87129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248718356089: \"0b01b808-b5a0-4cbf-9180-97717d7d919a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8016438
+        "gn:id":8016438,
+        "ovtr:id":"0b01b808-b5a0-4cbf-9180-97717d7d919a"
     },
     "wof:country":"BD",
     "wof:geomhash":"89c52e29cb099aab121da291c8708d1d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193167131,
-    "wof:lastmodified":1566608400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panchgram",
     "wof:parent_id":1108694687,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"90.96333,23.23,91.00333,23.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812801848410: \"51561326-b1d8-451e-9e7a-47d5f95bb940\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1197617
+        "gn:id":1197617,
+        "ovtr:id":"51561326-b1d8-451e-9e7a-47d5f95bb940"
     },
     "wof:country":"BD",
     "wof:geomhash":"4c0cb3c05de2625fd5db32bd667d8e84",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193085601,
-    "wof:lastmodified":1566608312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaneswar",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

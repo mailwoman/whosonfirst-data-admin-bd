@@ -29,6 +29,12 @@
     "lbl:bbox":"91.32833,24.85217,91.36833,24.89217",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002065403205: \"bd2cd106-d4dc-43ba-81ce-82c01f486815\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1192140
+        "gn:id":1192140,
+        "ovtr:id":"bd2cd106-d4dc-43ba-81ce-82c01f486815"
     },
     "wof:country":"BD",
     "wof:geomhash":"dfe770649bd82e56d28250e22b073a18",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243097305,
-    "wof:lastmodified":1566609444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pathariya",
     "wof:parent_id":421201931,
     "wof:placetype":"locality",

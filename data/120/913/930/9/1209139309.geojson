@@ -29,6 +29,12 @@
     "lbl:bbox":"89.30381,24.41069,89.34381,24.45069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505218104043: \"34b31da0-784a-4e3c-86ce-15db0a3318d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1195329
+        "gn:id":1195329,
+        "ovtr:id":"34b31da0-784a-4e3c-86ce-15db0a3318d3"
     },
     "wof:country":"BD",
     "wof:geomhash":"8c9d40ed4edc416411941e91da3ec6ca",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209139309,
-    "wof:lastmodified":1566607936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majhira",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

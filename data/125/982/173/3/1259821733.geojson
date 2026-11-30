@@ -29,6 +29,12 @@
     "lbl:bbox":"90.87993,23.34374,90.91993,23.38374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8680825606493: \"0f0ee9d0-9bd7-41d3-b5e2-d16d9c2cf5c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1197033
+        "gn:id":1197033,
+        "ovtr:id":"0f0ee9d0-9bd7-41d3-b5e2-d16d9c2cf5c2"
     },
     "wof:country":"BD",
     "wof:geomhash":"df961dab9a7dc9efa55cd0bc26f0148b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259821733,
-    "wof:lastmodified":1566610095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumarkasa",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

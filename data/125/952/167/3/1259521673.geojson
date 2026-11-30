@@ -29,6 +29,12 @@
     "lbl:bbox":"90.75489,23.12517,90.79489,23.16517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204260907294: \"53f9abb6-cdee-478d-96ba-d3d995e743be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1190120
+        "gn:id":1190120,
+        "ovtr:id":"53f9abb6-cdee-478d-96ba-d3d995e743be"
     },
     "wof:country":"BD",
     "wof:geomhash":"d84a5ef1a54a16f9d2e543b504799b39",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259521673,
-    "wof:lastmodified":1566610004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramdaserbag",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

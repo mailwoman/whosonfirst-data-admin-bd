@@ -29,6 +29,12 @@
     "lbl:bbox":"90.7822,23.234,90.8222,23.274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870988220810: \"aa715ed8-676c-41f0-bfa1-fffee1482ffd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1209465
+        "gn:id":1209465,
+        "ovtr:id":"aa715ed8-676c-41f0-bfa1-fffee1482ffd"
     },
     "wof:country":"BD",
     "wof:geomhash":"b6f44f482a5df69c5bb341242351912c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193183619,
-    "wof:lastmodified":1566608388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Betiapara",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

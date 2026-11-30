@@ -29,6 +29,12 @@
     "lbl:bbox":"89.82187,23.26897,89.86187,23.30897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607096641319: \"31b2287d-0437-462c-b248-d7f5312f4d48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1204548
+        "gn:id":1204548,
+        "ovtr:id":"31b2287d-0437-462c-b248-d7f5312f4d48"
     },
     "wof:country":"BD",
     "wof:geomhash":"bd6041918659c442d9f9e8bfbf833707",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260113699,
-    "wof:lastmodified":1566608585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhakpara",
     "wof:parent_id":421194867,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"90.39105,22.14858,90.43105,22.18858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795751239850: \"48598f6b-0f88-47bb-bf39-ab3fc02ce855\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8304402
+        "gn:id":8304402,
+        "ovtr:id":"48598f6b-0f88-47bb-bf39-ab3fc02ce855"
     },
     "wof:country":"BD",
     "wof:geomhash":"c4001ff29f062dcdbcc395d17cc9f180",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276370341,
-    "wof:lastmodified":1566607614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galachipa",
     "wof:parent_id":421169845,
     "wof:placetype":"locality",

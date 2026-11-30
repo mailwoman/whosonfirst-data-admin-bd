@@ -29,6 +29,12 @@
     "lbl:bbox":"90.33023,23.69617,90.37023,23.73617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567816640244: \"d9e4479f-b81d-4971-96fd-2a352f4ccc40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1209174
+        "gn:id":1209174,
+        "ovtr:id":"d9e4479f-b81d-4971-96fd-2a352f4ccc40"
     },
     "wof:country":"BD",
     "wof:geomhash":"667223fed90525bf4478fb181e755103",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276267163,
-    "wof:lastmodified":1566607102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhararia",
     "wof:parent_id":421187803,
     "wof:placetype":"locality",

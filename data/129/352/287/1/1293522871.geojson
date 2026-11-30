@@ -29,6 +29,12 @@
     "lbl:bbox":"90.47391,24.48258,90.51391,24.52258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903513095218: \"1a0a7e24-bb08-47de-84c0-5c64ca132e87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210729
+        "gn:id":1210729,
+        "ovtr:id":"1a0a7e24-bb08-47de-84c0-5c64ca132e87"
     },
     "wof:country":"BD",
     "wof:geomhash":"35b17f5009008d6d5d8f0d9ae810cef2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293522871,
-    "wof:lastmodified":1566606719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bara Baria",
     "wof:parent_id":421185469,
     "wof:placetype":"locality",

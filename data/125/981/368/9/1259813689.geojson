@@ -26,6 +26,12 @@
     "lbl:bbox":"89.96632,22.06647,90.00632,22.10647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513951369083: \"6fe27a58-e6f2-4abb-a7f7-65f5d7b37bc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7475940
+        "gn:id":7475940,
+        "ovtr:id":"6fe27a58-e6f2-4abb-a7f7-65f5d7b37bc4"
     },
     "wof:country":"BD",
     "wof:geomhash":"5f86717d41c170bb0ca9240f601c7c8a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259813689,
-    "wof:lastmodified":1566610225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalamegha",
     "wof:parent_id":421176043,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.28354,22.28385,89.32354,22.32385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470864908589: \"ddc32b4f-330d-4e48-8023-6c26c14a1e10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1185669
+        "gn:id":1185669,
+        "ovtr:id":"ddc32b4f-330d-4e48-8023-6c26c14a1e10"
     },
     "wof:country":"BD",
     "wof:geomhash":"0053e0f0a70aac6ae963e986307010ff",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310035821,
-    "wof:lastmodified":1566608956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uttar Bedkashi",
     "wof:parent_id":421185473,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.63865,22.76327,89.67865,22.80327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8810214301265: \"1a82c14a-8705-402b-b727-2a81da56169e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7486357
+        "gn:id":7486357,
+        "ovtr:id":"1a82c14a-8705-402b-b727-2a81da56169e"
     },
     "wof:country":"BD",
     "wof:geomhash":"3c5938a646e6bbd7e914843292c5f82f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276160719,
-    "wof:lastmodified":1566607135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salpa Bahirdia",
     "wof:parent_id":421185473,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.10407,25.20395,89.14407,25.24395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813281854713: \"7f403802-9f29-430a-a760-cef47745d41c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8537103
+        "gn:id":8537103,
+        "ovtr:id":"7f403802-9f29-430a-a760-cef47745d41c"
     },
     "wof:country":"BD",
     "wof:geomhash":"32227e424495c559f24761752a15ea37",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193174539,
-    "wof:lastmodified":1566608429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barail",
     "wof:parent_id":1108694681,
     "wof:placetype":"locality",

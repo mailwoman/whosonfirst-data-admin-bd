@@ -29,6 +29,12 @@
     "lbl:bbox":"89.49997,22.58684,89.53997,22.62684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800028150233: \"87b9280f-c612-4dcf-97f4-3de06073af57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1192550
+        "gn:id":1192550,
+        "ovtr:id":"87b9280f-c612-4dcf-97f4-3de06073af57"
     },
     "wof:country":"BD",
     "wof:geomhash":"2b7fdbbb7f7399cb5d3f71a1571cba07",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327164151,
-    "wof:lastmodified":1566606220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pankhali",
     "wof:parent_id":421185473,
     "wof:placetype":"locality",

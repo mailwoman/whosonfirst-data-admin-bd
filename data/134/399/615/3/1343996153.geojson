@@ -29,6 +29,12 @@
     "lbl:bbox":"91.18954,23.06127,91.22954,23.10127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140242218790: \"acace8af-a674-4483-9922-4e24251cba90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1204819
+        "gn:id":1204819,
+        "ovtr:id":"acace8af-a674-4483-9922-4e24251cba90"
     },
     "wof:country":"BD",
     "wof:geomhash":"a86c5db542401703c5ba2fe1833268d2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343996153,
-    "wof:lastmodified":1566606346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daulkhar",
     "wof:parent_id":421187801,
     "wof:placetype":"locality",

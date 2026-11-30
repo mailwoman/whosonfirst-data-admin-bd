@@ -29,6 +29,12 @@
     "lbl:bbox":"89.38424,24.79579,89.42424,24.83579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582070600707: \"8e70c860-4b3f-4563-9a20-103caa86d51b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1201099
+        "gn:id":1201099,
+        "ovtr:id":"8e70c860-4b3f-4563-9a20-103caa86d51b"
     },
     "wof:country":"BD",
     "wof:geomhash":"751526add0a74a056e65fc77e99ffdbe",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310139249,
-    "wof:lastmodified":1566608742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Helanchapara",
     "wof:parent_id":421187793,
     "wof:placetype":"locality",

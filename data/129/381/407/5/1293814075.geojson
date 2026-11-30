@@ -29,6 +29,12 @@
     "lbl:bbox":"88.53784,24.49481,88.57784,24.53481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101050982661: \"fd2b27ed-4e8c-4ad4-a2ab-961302e38cb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7482091
+        "gn:id":7482091,
+        "ovtr:id":"fd2b27ed-4e8c-4ad4-a2ab-961302e38cb0"
     },
     "wof:country":"BD",
     "wof:geomhash":"5d774aef8b532e7204f370e8a6db33e5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293814075,
-    "wof:lastmodified":1566607009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chanduria",
     "wof:parent_id":421172439,
     "wof:placetype":"locality",

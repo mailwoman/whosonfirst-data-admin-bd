@@ -29,6 +29,12 @@
     "lbl:bbox":"89.05933,25.40051,89.09933,25.44051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583193055301: \"3f47b8e1-e888-42d6-8661-753c6b118384\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -122,7 +128,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8064806
+        "gn:id":8064806,
+        "ovtr:id":"3f47b8e1-e888-42d6-8661-753c6b118384"
     },
     "wof:country":"BD",
     "wof:geomhash":"f38e8abf5433eef758f585c1f7beaf3e",
@@ -136,7 +143,7 @@
         }
     ],
     "wof:id":1226780971,
-    "wof:lastmodified":1636495563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nawabganj",
     "wof:parent_id":1108694671,
     "wof:placetype":"locality",

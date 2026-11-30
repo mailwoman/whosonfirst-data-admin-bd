@@ -30,6 +30,12 @@
     "lbl:bbox":"90.64667,23.34667,90.68667,23.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408100563488: \"94f32817-0015-4b01-93fb-489c2428d78d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1197473
+        "gn:id":1197473,
+        "ovtr:id":"94f32817-0015-4b01-93fb-489c2428d78d"
     },
     "wof:country":"BD",
     "wof:geomhash":"c81bd68a60628d9c6a53db271bfa09c7",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259521657,
-    "wof:lastmodified":1566610008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khas Uddhamdi",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

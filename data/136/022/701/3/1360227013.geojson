@@ -29,6 +29,12 @@
     "lbl:bbox":"90.89159,23.13692,90.93159,23.17692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425399592960: \"6ded1cd3-64b7-410b-89e1-4e8dfe248750\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1187868
+        "gn:id":1187868,
+        "ovtr:id":"6ded1cd3-64b7-410b-89e1-4e8dfe248750"
     },
     "wof:country":"BD",
     "wof:geomhash":"cb72de63314d31caa6deb82be0bb4faf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360227013,
-    "wof:lastmodified":1566609045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simulia",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

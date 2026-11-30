@@ -29,6 +29,12 @@
     "lbl:bbox":"89.24842,24.50946,89.28842,24.54946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752621381197: \"df1fff8e-e31a-47fd-b2ef-7471202c731a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1196672
+        "gn:id":1196672,
+        "ovtr:id":"df1fff8e-e31a-47fd-b2ef-7471202c731a"
     },
     "wof:country":"BD",
     "wof:geomhash":"fce1eca8880584237965df980068a356",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209645253,
-    "wof:lastmodified":1566607795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumgram",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

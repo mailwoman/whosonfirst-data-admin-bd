@@ -29,6 +29,12 @@
     "lbl:bbox":"90.94991,23.21313,90.98991,23.25313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756794690423: \"ec69c970-0ed1-4b58-a817-a52b4d9def1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1208828
+        "gn:id":1208828,
+        "ovtr:id":"ec69c970-0ed1-4b58-a817-a52b4d9def1b"
     },
     "wof:country":"BD",
     "wof:geomhash":"727819861a417e114ad1d38ff66e3d79",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276172393,
-    "wof:lastmodified":1566607074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bholadighi",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

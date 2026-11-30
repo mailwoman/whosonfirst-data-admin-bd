@@ -29,6 +29,12 @@
     "lbl:bbox":"88.88264,25.7259,88.92264,25.7659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107437049044: \"a738bdd9-ab07-4a7d-9946-63c2d1e26a36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7481033
+        "gn:id":7481033,
+        "ovtr:id":"a738bdd9-ab07-4a7d-9946-63c2d1e26a36"
     },
     "wof:country":"BD",
     "wof:geomhash":"1aac831ea090826aa49d9116b2f1cd46",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226376021,
-    "wof:lastmodified":1566610712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulaichandi",
     "wof:parent_id":1108694695,
     "wof:placetype":"locality",

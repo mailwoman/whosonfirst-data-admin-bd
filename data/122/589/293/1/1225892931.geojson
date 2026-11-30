@@ -29,6 +29,12 @@
     "lbl:bbox":"92.13488,21.14903,92.17488,21.18903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456932697248: \"d668c5f7-5fb5-439c-9b6f-01e72a422466\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6423318
+        "gn:id":6423318,
+        "ovtr:id":"d668c5f7-5fb5-439c-9b6f-01e72a422466"
     },
     "wof:country":"BD",
     "wof:geomhash":"a93b9acfa4bc72b25ad6250f10b7bdd2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225892931,
-    "wof:lastmodified":1566610502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thaingkhali",
     "wof:parent_id":421205057,
     "wof:placetype":"locality",

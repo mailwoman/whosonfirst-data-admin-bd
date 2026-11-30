@@ -29,6 +29,12 @@
     "lbl:bbox":"92.06841,21.28619,92.10841,21.32619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805959922295: \"e9324383-b967-4575-a93b-052b5981b581\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6416604
+        "gn:id":6416604,
+        "ovtr:id":"e9324383-b967-4575-a93b-052b5981b581"
     },
     "wof:country":"BD",
     "wof:geomhash":"251421b0fd933071366e574bf831b437",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309844193,
-    "wof:lastmodified":1566609265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marichapalong",
     "wof:parent_id":421205057,
     "wof:placetype":"locality",

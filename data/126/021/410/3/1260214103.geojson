@@ -29,6 +29,12 @@
     "lbl:bbox":"91.98184,25.12935,92.02184,25.16935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080112799326: \"328830a7-c088-4de4-99bf-e64f4fe96dab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1200592
+        "gn:id":1200592,
+        "ovtr:id":"328830a7-c088-4de4-99bf-e64f4fe96dab"
     },
     "wof:country":"BD",
     "wof:geomhash":"85aca9c8619e2477230b8da367a86e6e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260214103,
-    "wof:lastmodified":1566608632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaflang",
     "wof:parent_id":421187795,
     "wof:placetype":"locality",

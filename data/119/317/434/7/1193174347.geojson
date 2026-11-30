@@ -29,6 +29,12 @@
     "lbl:bbox":"89.62872,22.8515,89.66872,22.8915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266158186235: \"ad35c8db-a9ac-45fb-802e-fa9945abde6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7486317
+        "gn:id":7486317,
+        "ovtr:id":"ad35c8db-a9ac-45fb-802e-fa9945abde6d"
     },
     "wof:country":"BD",
     "wof:geomhash":"132555efd030e04cb402c076dc30c0c2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193174347,
-    "wof:lastmodified":1566608440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shekpura",
     "wof:parent_id":421185473,
     "wof:placetype":"locality",

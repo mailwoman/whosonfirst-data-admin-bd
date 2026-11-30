@@ -26,6 +26,12 @@
     "lbl:bbox":"91.09556,24.2584,91.13556,24.2984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912894969841: \"51370cee-d08f-4756-8355-8d707759ec54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8430374
+        "gn:id":8430374,
+        "ovtr:id":"51370cee-d08f-4756-8355-8d707759ec54"
     },
     "wof:country":"BD",
     "wof:geomhash":"7ba866b4ea931f97fd8031559549c612",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293817079,
-    "wof:lastmodified":1566607007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Astagram",
     "wof:parent_id":421170483,
     "wof:placetype":"locality",

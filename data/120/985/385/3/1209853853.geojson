@@ -29,6 +29,12 @@
     "lbl:bbox":"91.09667,23.34667,91.13667,23.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408971409777: \"d23a1192-43c7-470d-b577-45281c6b82e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1191210
+        "gn:id":1191210,
+        "ovtr:id":"d23a1192-43c7-470d-b577-45281c6b82e0"
     },
     "wof:country":"BD",
     "wof:geomhash":"132f674273b9531baceecef60d2f0fd9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209853853,
-    "wof:lastmodified":1566607906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phalkamuri",
     "wof:parent_id":421187801,
     "wof:placetype":"locality",

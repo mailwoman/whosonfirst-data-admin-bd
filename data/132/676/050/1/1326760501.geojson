@@ -29,6 +29,12 @@
     "lbl:bbox":"88.78356,23.87425,88.82356,23.91425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042752328878: \"7270e0a0-e9fb-469b-a9e4-0c6710d12f8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1211146
+        "gn:id":1211146,
+        "ovtr:id":"7270e0a0-e9fb-469b-a9e4-0c6710d12f8b"
     },
     "wof:country":"BD",
     "wof:geomhash":"71f390b9beee2fd34c756ba2204d1d83",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326760501,
-    "wof:lastmodified":1566606116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bamundih",
     "wof:parent_id":421191661,
     "wof:placetype":"locality",

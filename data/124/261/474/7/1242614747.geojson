@@ -29,6 +29,12 @@
     "lbl:bbox":"90.04225,24.78501,90.08225,24.82501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605312387929: \"6e0862c7-0642-4ae0-a3a0-3da2dc7ec602\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210878
+        "gn:id":1210878,
+        "ovtr:id":"6e0862c7-0642-4ae0-a3a0-3da2dc7ec602"
     },
     "wof:country":"BD",
     "wof:geomhash":"21fdef79d3f5c40b03e610cd72288cd5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242614747,
-    "wof:lastmodified":1566609585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banschara",
     "wof:parent_id":421191923,
     "wof:placetype":"locality",

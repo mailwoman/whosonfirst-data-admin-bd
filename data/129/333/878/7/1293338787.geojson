@@ -29,6 +29,12 @@
     "lbl:bbox":"90.78165,23.35772,90.82165,23.39772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547370128624: \"cddb0756-0061-436e-9888-d054cf1a0b0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1207127
+        "gn:id":1207127,
+        "ovtr:id":"cddb0756-0061-436e-9888-d054cf1a0b0e"
     },
     "wof:country":"BD",
     "wof:geomhash":"ebd4c53b6f68d556793281fd7705cc3b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293338787,
-    "wof:lastmodified":1566606977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Charatbhanga",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

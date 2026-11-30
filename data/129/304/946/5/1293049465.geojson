@@ -29,6 +29,12 @@
     "lbl:bbox":"90.78722,23.26864,90.82722,23.30864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811420899109: \"52e99865-6f5b-401f-80e1-1eb33a22d0fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1209282
+        "gn:id":1209282,
+        "ovtr:id":"52e99865-6f5b-401f-80e1-1eb33a22d0fb"
     },
     "wof:country":"BD",
     "wof:geomhash":"104c2d8cf4b9967cb96224d46cf9f120",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293049465,
-    "wof:lastmodified":1566606927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhajnakhal",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"90.20397,24.47751,90.24397,24.51751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8825891885935: \"9672de20-445e-4370-ab97-1956599804a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1200765
+        "gn:id":1200765,
+        "ovtr:id":"9672de20-445e-4370-ab97-1956599804a8"
     },
     "wof:country":"BD",
     "wof:geomhash":"a386aa1bbb554cf02334efa662986ffb",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209545699,
-    "wof:lastmodified":1566607709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Inayetpur",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

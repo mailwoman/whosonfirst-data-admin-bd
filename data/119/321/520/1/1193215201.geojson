@@ -29,6 +29,12 @@
     "lbl:bbox":"91.84472,22.17675,91.88472,22.21675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549203312622: \"6ec1f643-ec99-491b-9cc0-51429fec33ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6415440
+        "gn:id":6415440,
+        "ovtr:id":"6ec1f643-ec99-491b-9cc0-51429fec33ef"
     },
     "wof:country":"BD",
     "wof:geomhash":"0c5966383045f280faf48abc02e197d0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193215201,
-    "wof:lastmodified":1566608455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Battali",
     "wof:parent_id":421201541,
     "wof:placetype":"locality",

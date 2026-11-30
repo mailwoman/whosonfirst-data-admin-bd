@@ -29,6 +29,12 @@
     "lbl:bbox":"90.7006,23.09501,90.7406,23.13501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064946489912: \"102af9ee-3fc1-4b76-b51f-2c81c53c2528\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1196196
+        "gn:id":1196196,
+        "ovtr:id":"102af9ee-3fc1-4b76-b51f-2c81c53c2528"
     },
     "wof:country":"BD",
     "wof:geomhash":"19ab253f6cfee56d0a0ea3670010c5ef",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226698535,
-    "wof:lastmodified":1566610371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lam Char",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

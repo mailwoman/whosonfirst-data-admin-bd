@@ -29,6 +29,12 @@
     "lbl:bbox":"90.68028,23.19753,90.72028,23.23753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797245382877: \"56863944-265d-4044-baaf-054d568a8cce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1206631
+        "gn:id":1206631,
+        "ovtr:id":"56863944-265d-4044-baaf-054d568a8cce"
     },
     "wof:country":"BD",
     "wof:geomhash":"dde4c2948630a772a09dd028d6cd7e91",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293531797,
-    "wof:lastmodified":1566606716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Char Measa",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

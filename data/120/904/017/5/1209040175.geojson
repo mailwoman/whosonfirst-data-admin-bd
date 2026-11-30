@@ -29,6 +29,12 @@
     "lbl:bbox":"89.95122,22.68919,89.99122,22.72919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539420437087: \"4a4c7919-7766-4db1-a49d-3c687e29cba7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1477497
+        "gn:id":1477497,
+        "ovtr:id":"4a4c7919-7766-4db1-a49d-3c687e29cba7"
     },
     "wof:country":"BD",
     "wof:geomhash":"0a279799a2059f861ce43fa75a3399b0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209040175,
-    "wof:lastmodified":1566608079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazipur",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

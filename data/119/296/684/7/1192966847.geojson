@@ -29,6 +29,12 @@
     "lbl:bbox":"90.67283,23.14606,90.71283,23.18606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463291856897: \"b9f3f446-2797-4679-b9e6-c18d34bd486e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1197022
+        "gn:id":1197022,
+        "ovtr:id":"b9f3f446-2797-4679-b9e6-c18d34bd486e"
     },
     "wof:country":"BD",
     "wof:geomhash":"adeb58cf415e6a933cd34dcbd482ed8b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1192966847,
-    "wof:lastmodified":1566608377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Komroa",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

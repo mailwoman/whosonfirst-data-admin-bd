@@ -29,6 +29,12 @@
     "lbl:bbox":"89.64766,22.7061,89.68766,22.7461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301810999492: \"1709244e-ae2c-4036-888a-5d28a7670502\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1191119
+        "gn:id":1191119,
+        "ovtr:id":"1709244e-ae2c-4036-888a-5d28a7670502"
     },
     "wof:country":"BD",
     "wof:geomhash":"2bdd25c197628f1f76bc51c447e646a9",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209448361,
-    "wof:lastmodified":1566608231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piljanga",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

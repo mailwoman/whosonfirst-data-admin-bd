@@ -29,6 +29,12 @@
     "lbl:bbox":"91.92243,21.97678,91.96243,22.01678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597030172812: \"5d29e3de-2522-4396-ac90-49fa45098cd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6415371
+        "gn:id":6415371,
+        "ovtr:id":"5d29e3de-2522-4396-ac90-49fa45098cd7"
     },
     "wof:country":"BD",
     "wof:geomhash":"7409baf5341f48d895b8a8aa51ccddfb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209463433,
-    "wof:lastmodified":1566607850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banskhali",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"90.79449,24.12372,90.83449,24.16372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112538817284: \"6edcd068-05aa-4eb4-b459-669eb105a011\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1198085
+        "gn:id":1198085,
+        "ovtr:id":"6edcd068-05aa-4eb4-b459-669eb105a011"
     },
     "wof:country":"BD",
     "wof:geomhash":"b747a2d8ec7f861ebc543b7a7ff79d8e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343498443,
-    "wof:lastmodified":1566606459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kauartek",
     "wof:parent_id":421169707,
     "wof:placetype":"locality",

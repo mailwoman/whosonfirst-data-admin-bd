@@ -26,6 +26,12 @@
     "lbl:bbox":"89.35581,23.64391,89.39581,23.68391",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872808993869: \"a4d9ce92-b9fb-4637-893a-8d25d8b9e3a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1193432
+        "gn:id":1193432,
+        "ovtr:id":"a4d9ce92-b9fb-4637-893a-8d25d8b9e3a3"
     },
     "wof:country":"BD",
     "wof:geomhash":"91480641816512ce843976b9e3e76dc9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243291803,
-    "wof:lastmodified":1566609879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nangalband",
     "wof:parent_id":1108694699,
     "wof:placetype":"locality",

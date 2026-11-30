@@ -29,6 +29,12 @@
     "lbl:bbox":"89.85829,23.82994,89.89829,23.86994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674874335024: \"e40f48ff-c335-4e2a-ade1-e2b8f1fc6786\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1195660
+        "gn:id":1195660,
+        "ovtr:id":"e40f48ff-c335-4e2a-ade1-e2b8f1fc6786"
     },
     "wof:country":"BD",
     "wof:geomhash":"f820861b87d1b306bafb0fa56872870d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309749519,
-    "wof:lastmodified":1566609344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahadebpur",
     "wof:parent_id":421191745,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.13451,26.10449,89.17451,26.14449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350816045098: \"cb5d8ae0-2377-46a5-802e-ef40af85a651\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8207202
+        "gn:id":8207202,
+        "ovtr:id":"cb5d8ae0-2377-46a5-802e-ef40af85a651"
     },
     "wof:country":"BD",
     "wof:geomhash":"8bc0bec3a00ba4c4219f8ef84f3d4fb4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343792139,
-    "wof:lastmodified":1566606420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanbhanga",
     "wof:parent_id":1108694687,
     "wof:placetype":"locality",

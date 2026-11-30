@@ -29,6 +29,12 @@
     "lbl:bbox":"88.87947,26.18685,88.91947,26.22685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817157430573: \"dc8fc482-0e61-4242-a0ec-b5a016aea482\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7105530
+        "gn:id":7105530,
+        "ovtr:id":"dc8fc482-0e61-4242-a0ec-b5a016aea482"
     },
     "wof:country":"BD",
     "wof:geomhash":"bf00cb98244dbc58d309cb71c204059a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209034615,
-    "wof:lastmodified":1566608059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhakurapara",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

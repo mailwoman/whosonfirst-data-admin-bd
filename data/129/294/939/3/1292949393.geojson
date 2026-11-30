@@ -29,6 +29,12 @@
     "lbl:bbox":"90.78106,23.23709,90.82106,23.27709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8672174395937: \"14b360e4-feb0-49d1-82f2-93966657cc2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1187245
+        "gn:id":1187245,
+        "ovtr:id":"14b360e4-feb0-49d1-82f2-93966657cc2b"
     },
     "wof:country":"BD",
     "wof:geomhash":"ceca18f56d7cec950640e3c7860dcbed",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292949393,
-    "wof:lastmodified":1566606737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srinarayanpur",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"91.04667,23.38,91.08667,23.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381564898817: \"c644309c-9bf1-4fbc-bc2a-52f425661abe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1188667
+        "gn:id":1188667,
+        "ovtr:id":"c644309c-9bf1-4fbc-bc2a-52f425661abe"
     },
     "wof:country":"BD",
     "wof:geomhash":"3f62ccec9308b13d7ca66ac20626c327",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209363167,
-    "wof:lastmodified":1566607706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarabati",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

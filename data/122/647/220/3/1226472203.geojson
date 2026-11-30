@@ -29,6 +29,12 @@
     "lbl:bbox":"89.42799,22.42618,89.46799,22.46618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231298165591: \"d436373e-b937-4fd2-93e0-4c9f9d29ab92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1193569
+        "gn:id":1193569,
+        "ovtr:id":"d436373e-b937-4fd2-93e0-4c9f9d29ab92"
     },
     "wof:country":"BD",
     "wof:geomhash":"4beed91da9979c1a2a477603ba7b3d10",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226472203,
-    "wof:lastmodified":1566610603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nalian",
     "wof:parent_id":421185473,
     "wof:placetype":"locality",

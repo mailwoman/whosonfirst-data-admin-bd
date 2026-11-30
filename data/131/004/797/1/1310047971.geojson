@@ -29,6 +29,12 @@
     "lbl:bbox":"92.28268,20.81021,92.32268,20.85021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930814601887: \"2a7520c9-cb0a-4755-b09d-34e88bdf93aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7476392
+        "gn:id":7476392,
+        "ovtr:id":"2a7520c9-cb0a-4755-b09d-34e88bdf93aa"
     },
     "wof:country":"BD",
     "wof:geomhash":"8020d93df68cb94e35db883aab22a1b8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310047971,
-    "wof:lastmodified":1566608965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shikdarpara",
     "wof:parent_id":421205057,
     "wof:placetype":"locality",

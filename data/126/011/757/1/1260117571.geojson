@@ -29,6 +29,12 @@
     "lbl:bbox":"90.1317,23.53521,90.1717,23.57521",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302931503726: \"c462b47f-19d3-46e0-807c-3b96e7449ae3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1193168
+        "gn:id":1193168,
+        "ovtr:id":"c462b47f-19d3-46e0-807c-3b96e7449ae3"
     },
     "wof:country":"BD",
     "wof:geomhash":"2c1544584d89847333f9434f50f3aae0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260117571,
-    "wof:lastmodified":1566608588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narisa",
     "wof:parent_id":421187803,
     "wof:placetype":"locality",

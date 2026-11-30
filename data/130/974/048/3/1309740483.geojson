@@ -29,6 +29,12 @@
     "lbl:bbox":"89.68095,26.08626,89.72095,26.12626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8918195263489: \"15532d66-c0d1-4d4c-a15c-06f5c393bf5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8038835
+        "gn:id":8038835,
+        "ovtr:id":"15532d66-c0d1-4d4c-a15c-06f5c393bf5d"
     },
     "wof:country":"BD",
     "wof:geomhash":"5b9ac38d1ec3cbe20b19aca1f487c5dc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309740483,
-    "wof:lastmodified":1566609328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paiker Chhara",
     "wof:parent_id":1108694685,
     "wof:placetype":"locality",

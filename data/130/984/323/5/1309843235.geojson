@@ -29,6 +29,12 @@
     "lbl:bbox":"89.46028,25.29499,89.50028,25.33499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451165416411: \"983ecdb5-1ffb-4393-b080-afca3876fa43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7897126
+        "gn:id":7897126,
+        "ovtr:id":"983ecdb5-1ffb-4393-b080-afca3876fa43"
     },
     "wof:country":"BD",
     "wof:geomhash":"4c2801acad8d5345e5e88091815369b5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309843235,
-    "wof:lastmodified":1566609262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahapara",
     "wof:parent_id":1108694675,
     "wof:placetype":"locality",

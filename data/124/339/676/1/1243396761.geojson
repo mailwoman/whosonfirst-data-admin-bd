@@ -29,6 +29,12 @@
     "lbl:bbox":"89.60094,23.17363,89.64094,23.21363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414403292938: \"2d4534f6-e1c6-445c-999a-63a9130b90ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1198239
+        "gn:id":1198239,
+        "ovtr:id":"2d4534f6-e1c6-445c-999a-63a9130b90ca"
     },
     "wof:country":"BD",
     "wof:geomhash":"b9e960f52cf3017bdda9709a9916d00e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243396761,
-    "wof:lastmodified":1566609501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasipur",
     "wof:parent_id":421205213,
     "wof:placetype":"locality",

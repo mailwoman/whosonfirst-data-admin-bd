@@ -29,6 +29,12 @@
     "lbl:bbox":"90.26989,23.77667,90.30989,23.81667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316755597045: \"fa6816b0-bae2-44d5-8c3b-be3675ceb351\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1211326
+        "gn:id":1211326,
+        "ovtr:id":"fa6816b0-bae2-44d5-8c3b-be3675ceb351"
     },
     "wof:country":"BD",
     "wof:geomhash":"e607b576cd8ca61c7880f9543b3f5ea9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343591125,
-    "wof:lastmodified":1566606515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baliarpur",
     "wof:parent_id":421187803,
     "wof:placetype":"locality",

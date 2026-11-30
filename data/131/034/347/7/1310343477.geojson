@@ -30,6 +30,12 @@
     "lbl:bbox":"91.39667,22.83,91.43667,22.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789252093671: \"f13c0249-f8d2-4a3e-a458-bbdf88ffbe45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1188108
+        "gn:id":1188108,
+        "ovtr:id":"f13c0249-f8d2-4a3e-a458-bbdf88ffbe45"
     },
     "wof:country":"BD",
     "wof:geomhash":"90793e1b1382e45218cd36335794c82a",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310343477,
-    "wof:lastmodified":1566608987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shujapur",
     "wof:parent_id":421181771,
     "wof:placetype":"locality",

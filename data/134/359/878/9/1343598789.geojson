@@ -29,6 +29,12 @@
     "lbl:bbox":"89.38489,23.75212,89.42489,23.79212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963628686346: \"83175a6b-98f9-4a2b-8b2b-77a8474fab50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1196773
+        "gn:id":1196773,
+        "ovtr:id":"83175a6b-98f9-4a2b-8b2b-77a8474fab50"
     },
     "wof:country":"BD",
     "wof:geomhash":"6f132fbe59364f41cf67a986dfa3fa84",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343598789,
-    "wof:lastmodified":1566606509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulatia",
     "wof:parent_id":1108694699,
     "wof:placetype":"locality",

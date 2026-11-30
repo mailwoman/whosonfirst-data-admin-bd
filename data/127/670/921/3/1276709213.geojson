@@ -29,6 +29,12 @@
     "lbl:bbox":"90.64667,23.39667,90.68667,23.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351392576646: \"dfc29933-5d0b-454e-9cd5-2e1291246b68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1212932,
+        "ovtr:id":"dfc29933-5d0b-454e-9cd5-2e1291246b68",
         "wk:page":"Alipura"
     },
     "wof:country":"BD",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276709213,
-    "wof:lastmodified":1566607504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alipura",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

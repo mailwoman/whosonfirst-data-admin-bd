@@ -29,6 +29,12 @@
     "lbl:bbox":"89.344,23.72869,89.384,23.76869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036145468635: \"e0fd79bc-dd11-4e63-bcbe-3798131b358e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1188539
+        "gn:id":1188539,
+        "ovtr:id":"e0fd79bc-dd11-4e63-bcbe-3798131b358e"
     },
     "wof:country":"BD",
     "wof:geomhash":"2458a0e10a9757910b24be0a1a2897e4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344190483,
-    "wof:lastmodified":1566606555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarsa",
     "wof:parent_id":1108694699,
     "wof:placetype":"locality",

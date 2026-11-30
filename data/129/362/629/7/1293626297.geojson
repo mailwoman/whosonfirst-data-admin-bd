@@ -29,6 +29,12 @@
     "lbl:bbox":"89.02296,22.83928,89.06296,22.87928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186550079496: \"d3854b62-9d91-4f0f-82a4-cb08d883da38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1185203
+        "gn:id":1185203,
+        "ovtr:id":"d3854b62-9d91-4f0f-82a4-cb08d883da38"
     },
     "wof:country":"BD",
     "wof:geomhash":"04215d0401503a1d22e8d53963f4c9ff",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293626297,
-    "wof:lastmodified":1566606699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalaroa",
     "wof:parent_id":421201927,
     "wof:placetype":"locality",

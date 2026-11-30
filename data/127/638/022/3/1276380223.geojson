@@ -29,6 +29,12 @@
     "lbl:bbox":"90.93532,23.1627,90.97532,23.2027",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738192390032: \"af1d93a2-59b2-43c6-8bf0-fe30aed9d1ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1209899
+        "gn:id":1209899,
+        "ovtr:id":"af1d93a2-59b2-43c6-8bf0-fe30aed9d1ae"
     },
     "wof:country":"BD",
     "wof:geomhash":"7e0b994161a37cf57b67274b126b5935",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276380223,
-    "wof:lastmodified":1566607635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basupara",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

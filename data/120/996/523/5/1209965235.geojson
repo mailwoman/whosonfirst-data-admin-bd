@@ -29,6 +29,12 @@
     "lbl:bbox":"90.76099,23.17848,90.80099,23.21848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184737892324: \"bb8cc7f2-ce88-4f36-bfc2-04cfee45a472\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1189981
+        "gn:id":1189981,
+        "ovtr:id":"bb8cc7f2-ce88-4f36-bfc2-04cfee45a472"
     },
     "wof:country":"BD",
     "wof:geomhash":"ae95aff2e29f0ec936d4fadd2686e6b8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209965235,
-    "wof:lastmodified":1566607756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ram Narayanpur",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

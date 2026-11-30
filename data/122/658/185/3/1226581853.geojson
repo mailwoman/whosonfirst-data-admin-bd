@@ -29,6 +29,12 @@
     "lbl:bbox":"90.76657,23.31489,90.80657,23.35489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251082895351: \"116a474e-83e5-4576-8bc0-7079e0c90132\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1192077
+        "gn:id":1192077,
+        "ovtr:id":"116a474e-83e5-4576-8bc0-7079e0c90132"
     },
     "wof:country":"BD",
     "wof:geomhash":"19a9e79814af69032af51411a315e2e6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226581853,
-    "wof:lastmodified":1566610387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patuapara",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

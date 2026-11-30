@@ -29,6 +29,12 @@
     "lbl:bbox":"89.42623,24.45733,89.46623,24.49733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997716615774: \"be69de3f-e43a-4e2f-b87b-28418247871d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1192801
+        "gn:id":1192801,
+        "ovtr:id":"be69de3f-e43a-4e2f-b87b-28418247871d"
     },
     "wof:country":"BD",
     "wof:geomhash":"df47e995c149f833f9820c75f52c1c95",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293726835,
-    "wof:lastmodified":1566607041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nimgachhi",
     "wof:parent_id":421201929,
     "wof:placetype":"locality",

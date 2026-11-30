@@ -29,6 +29,12 @@
     "lbl:bbox":"90.83372,23.16035,90.87372,23.20035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247876210821: \"27cbaeaa-eec5-436e-9c41-f2c524b68d21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1207590
+        "gn:id":1207590,
+        "ovtr:id":"27cbaeaa-eec5-436e-9c41-f2c524b68d21"
     },
     "wof:country":"BD",
     "wof:geomhash":"0b18eea883be7353e8e17e23c7962af1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209853821,
-    "wof:lastmodified":1566607906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaliapara",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.68847,25.80116,89.72847,25.84116",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145975757937: \"4e6be75c-fe8c-454a-95bf-aeb43122a50e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7923418
+        "gn:id":7923418,
+        "ovtr:id":"4e6be75c-fe8c-454a-95bf-aeb43122a50e"
     },
     "wof:country":"BD",
     "wof:geomhash":"834b16f7afc908cb776c76fb2e90b0f9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327371173,
-    "wof:lastmodified":1566605887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panchgachi",
     "wof:parent_id":1108694685,
     "wof:placetype":"locality",

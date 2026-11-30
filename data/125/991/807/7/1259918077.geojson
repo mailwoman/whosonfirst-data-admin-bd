@@ -29,6 +29,12 @@
     "lbl:bbox":"92.10001,21.28385,92.14001,21.32385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430939359202: \"add44734-d513-4c95-8012-0c757d1c9569\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1201706
+        "gn:id":1201706,
+        "ovtr:id":"add44734-d513-4c95-8012-0c757d1c9569"
     },
     "wof:country":"BD",
     "wof:geomhash":"4a3f8c83d6519fb35e5b86efa68f36fb",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259918077,
-    "wof:lastmodified":1566609964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haldiapalong",
     "wof:parent_id":421205057,
     "wof:placetype":"locality",

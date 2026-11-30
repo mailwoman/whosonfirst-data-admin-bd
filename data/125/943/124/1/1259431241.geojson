@@ -29,6 +29,12 @@
     "lbl:bbox":"90.90052,23.77271,90.94052,23.81271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254587388784: \"af0b329b-6420-4396-817e-6a6acf68135f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1189693
+        "gn:id":1189693,
+        "ovtr:id":"af0b329b-6420-4396-817e-6a6acf68135f"
     },
     "wof:country":"BD",
     "wof:geomhash":"fd6f2c87e42e29d9d0e10b1888993fd8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259431241,
-    "wof:lastmodified":1566610200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratanpura",
     "wof:parent_id":1108694667,
     "wof:placetype":"locality",

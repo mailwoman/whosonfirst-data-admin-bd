@@ -29,6 +29,12 @@
     "lbl:bbox":"89.17286,24.49964,89.21286,24.53964",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726659686206: \"17050c38-8c0b-471c-991e-fef8abbc4933\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210161
+        "gn:id":1210161,
+        "ovtr:id":"17050c38-8c0b-471c-991e-fef8abbc4933"
     },
     "wof:country":"BD",
     "wof:geomhash":"291b63f33378750ea82ef3d13fe512de",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1309939369,
-    "wof:lastmodified":1566609276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baria",
     "wof:parent_id":421182115,
     "wof:placetype":"locality",

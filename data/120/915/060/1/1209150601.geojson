@@ -29,6 +29,12 @@
     "lbl:bbox":"91.21341,22.97102,91.25341,23.01102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177458102101: \"2daf5483-551a-49b9-abf8-f05faf287ae5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1462663
+        "gn:id":1462663,
+        "ovtr:id":"2daf5483-551a-49b9-abf8-f05faf287ae5"
     },
     "wof:country":"BD",
     "wof:geomhash":"8eb6b658cd5b940505528a306d55c314",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209150601,
-    "wof:lastmodified":1566607858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Senbag",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

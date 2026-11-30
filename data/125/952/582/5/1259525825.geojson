@@ -29,6 +29,12 @@
     "lbl:bbox":"90.68,23.08,90.72,23.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625302798903: \"f310565b-d920-4eda-a75b-fc3acd0e0b79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1189920
+        "gn:id":1189920,
+        "ovtr:id":"f310565b-d920-4eda-a75b-fc3acd0e0b79"
     },
     "wof:country":"BD",
     "wof:geomhash":"93eea305cc2c83203f4e49a0476fb4c8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259525825,
-    "wof:lastmodified":1566610014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rampur Hat",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

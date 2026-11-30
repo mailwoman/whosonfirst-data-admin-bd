@@ -29,6 +29,12 @@
     "lbl:bbox":"88.3011,25.90273,88.3411,25.94273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670200962891: \"03cc1797-4c2a-423e-b7e3-ace263cb99c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7487696
+        "gn:id":7487696,
+        "ovtr:id":"03cc1797-4c2a-423e-b7e3-ace263cb99c7"
     },
     "wof:country":"BD",
     "wof:geomhash":"91487f2ba6a6a617866ab8aa3eb3e413",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309843277,
-    "wof:lastmodified":1566609268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bachore",
     "wof:parent_id":1108694703,
     "wof:placetype":"locality",

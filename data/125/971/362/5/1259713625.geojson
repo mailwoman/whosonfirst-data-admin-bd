@@ -29,6 +29,12 @@
     "lbl:bbox":"91.25918,24.54653,91.29918,24.58653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856479827931: \"855c18d5-f587-4c14-b3af-16e5b2b078a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1200365
+        "gn:id":1200365,
+        "ovtr:id":"855c18d5-f587-4c14-b3af-16e5b2b078a4"
     },
     "wof:country":"BD",
     "wof:geomhash":"20f6c2a6ed1bf8bf657f43d78b11c71e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259713625,
-    "wof:lastmodified":1566610053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalsuka",
     "wof:parent_id":421176045,
     "wof:placetype":"locality",

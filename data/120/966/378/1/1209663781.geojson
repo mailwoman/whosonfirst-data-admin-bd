@@ -29,6 +29,12 @@
     "lbl:bbox":"92.2737,20.80913,92.3137,20.84913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648883230654: \"d42c960a-a8b8-4b49-b777-40c87f94824d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7476427
+        "gn:id":7476427,
+        "ovtr:id":"d42c960a-a8b8-4b49-b777-40c87f94824d"
     },
     "wof:country":"BD",
     "wof:geomhash":"42bec5b86d6cdc76c07767cdcbec6f98",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209663781,
-    "wof:lastmodified":1566608010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mundardeil",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

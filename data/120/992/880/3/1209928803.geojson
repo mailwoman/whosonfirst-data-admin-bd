@@ -26,6 +26,12 @@
     "lbl:bbox":"90.58,23.09667,90.62,23.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536734891501: \"42d06966-7db7-4b0e-8e3d-88cab9c448a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1193982
+        "gn:id":1193982,
+        "ovtr:id":"42d06966-7db7-4b0e-8e3d-88cab9c448a6"
     },
     "wof:country":"BD",
     "wof:geomhash":"65c1e9ecfec55f8e160c2081db8d6587",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209928803,
-    "wof:lastmodified":1566608012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mulambari",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"90.6287,24.37604,90.6687,24.41604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896672787482: \"efaa3dc4-0590-4559-bdc9-e33bfdc11219\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1206835
+        "gn:id":1206835,
+        "ovtr:id":"efaa3dc4-0590-4559-bdc9-e33bfdc11219"
     },
     "wof:country":"BD",
     "wof:geomhash":"07dba9c9d18d3704322ddf30dd01e33e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226078601,
-    "wof:lastmodified":1566610771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Char Jamail",
     "wof:parent_id":421170483,
     "wof:placetype":"locality",

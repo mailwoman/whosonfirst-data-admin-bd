@@ -29,6 +29,12 @@
     "lbl:bbox":"90.69513,23.1733,90.73513,23.2133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866832567988: \"140c72e2-7f75-4a66-b952-ea199fa62a77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1191300
+        "gn:id":1191300,
+        "ovtr:id":"140c72e2-7f75-4a66-b952-ea199fa62a77"
     },
     "wof:country":"BD",
     "wof:geomhash":"c487f0a0ceb3022a4ed8813d118c42ec",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209563735,
-    "wof:lastmodified":1566608115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pal Taluk",
     "wof:parent_id":85632475,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"90.91422,23.21637,90.95422,23.25637",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655063930263: \"cd63b012-634d-4545-8e1e-41be41c684a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1209038
+        "gn:id":1209038,
+        "ovtr:id":"cd63b012-634d-4545-8e1e-41be41c684a6"
     },
     "wof:country":"BD",
     "wof:geomhash":"211d9aa26ae912950257218c07d781cb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327476071,
-    "wof:lastmodified":1566606055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhatnikhola",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

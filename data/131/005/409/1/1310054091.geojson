@@ -29,6 +29,12 @@
     "lbl:bbox":"90.95712,23.19508,90.99712,23.23508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824383179560: \"d8073300-9f94-4595-aac5-cb7a36d74043\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1191197
+        "gn:id":1191197,
+        "ovtr:id":"d8073300-9f94-4595-aac5-cb7a36d74043"
     },
     "wof:country":"BD",
     "wof:geomhash":"ff17f115aca7fd2b7e647809a5fc6297",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310054091,
-    "wof:lastmodified":1566609025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fatikkhira",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

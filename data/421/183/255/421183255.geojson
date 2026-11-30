@@ -13,6 +13,12 @@
     "lbl:bbox":"90.14943,24.29988,90.18943,24.33988",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501181278182: \"f7eb983e-e45a-43c3-9c50-398708adc464\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
@@ -63,6 +69,7 @@
     "wof:concordances":{
         "gn:id":1189056,
         "gp:id":1911354,
+        "ovtr:id":"f7eb983e-e45a-43c3-9c50-398708adc464",
         "qs_pg:id":970066,
         "wd:id":"Q21745886"
     },
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":421183255,
-    "wof:lastmodified":1690856121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sakhipur",
     "wof:parent_id":421185471,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.63026,23.43243,89.67026,23.47243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072780304594: \"e1a5fb89-9832-4c57-a72a-6d65f6029b49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1202493
+        "gn:id":1202493,
+        "ovtr:id":"e1a5fb89-9832-4c57-a72a-6d65f6029b49"
     },
     "wof:country":"BD",
     "wof:geomhash":"1a771ce9e2bed660f92c37513742d0fd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360214465,
-    "wof:lastmodified":1566609168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghoshpur",
     "wof:parent_id":421198063,
     "wof:placetype":"locality",

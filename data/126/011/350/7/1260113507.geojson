@@ -29,6 +29,12 @@
     "lbl:bbox":"89.14707,25.97176,89.18707,26.01176",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010323559613: \"5c1a6e41-39f1-4037-87e7-bc76382f34c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7923924
+        "gn:id":7923924,
+        "ovtr:id":"5c1a6e41-39f1-4037-87e7-bc76382f34c7"
     },
     "wof:country":"BD",
     "wof:geomhash":"5dac26939d878ec2553cdab8b5cc8b0b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260113507,
-    "wof:lastmodified":1566608581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhatmari",
     "wof:parent_id":1108694687,
     "wof:placetype":"locality",

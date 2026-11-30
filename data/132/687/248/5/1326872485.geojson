@@ -29,6 +29,12 @@
     "lbl:bbox":"90.61333,23.46333,90.65333,23.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492415713803: \"ee39ccfe-40fd-4027-8d64-76c806be68ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1207263
+        "gn:id":1207263,
+        "ovtr:id":"ee39ccfe-40fd-4027-8d64-76c806be68ec"
     },
     "wof:country":"BD",
     "wof:geomhash":"b0f629f5001325d546742995f66b63a6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326872485,
-    "wof:lastmodified":1566605970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chandraykandi",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

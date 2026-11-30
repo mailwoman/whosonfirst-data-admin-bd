@@ -29,6 +29,12 @@
     "lbl:bbox":"90.9487,23.22778,90.9887,23.26778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668177582341: \"2c5c7b12-b123-4a32-ae7b-907a94bf1c9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1202482
+        "gn:id":1202482,
+        "ovtr:id":"2c5c7b12-b123-4a32-ae7b-907a94bf1c9d"
     },
     "wof:country":"BD",
     "wof:geomhash":"1c8fc6130715a5d78147aa48a4ae746d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260122385,
-    "wof:lastmodified":1566608464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghugusa",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"88.43364,26.45403,88.47364,26.49403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668511265157: \"950bf459-268d-44c7-a710-035c57484c35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7486852
+        "gn:id":7486852,
+        "ovtr:id":"950bf459-268d-44c7-a710-035c57484c35"
     },
     "wof:country":"BD",
     "wof:geomhash":"8fa8006ec08e3db20e7746c8eafdbd3a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225874667,
-    "wof:lastmodified":1566610538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buraburir Hat",
     "wof:parent_id":1108694697,
     "wof:placetype":"locality",

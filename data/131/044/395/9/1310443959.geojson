@@ -29,6 +29,12 @@
     "lbl:bbox":"90.84853,22.9635,90.88853,23.0035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334616274180: \"8cec389b-92c7-4d77-89af-288e4c1539e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1203898
+        "gn:id":1203898,
+        "ovtr:id":"8cec389b-92c7-4d77-89af-288e4c1539e6"
     },
     "wof:country":"BD",
     "wof:geomhash":"2365728653d31b2bebfb7d3442aa094c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310443959,
-    "wof:lastmodified":1566608887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dilsadpur",
     "wof:parent_id":421166521,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"90.96565,23.22168,91.00565,23.26168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919133701209: \"0f6f12e1-f35c-4f30-95b2-e547c40d4a13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1188317
+        "gn:id":1188317,
+        "ovtr:id":"0f6f12e1-f35c-4f30-95b2-e547c40d4a13"
     },
     "wof:country":"BD",
     "wof:geomhash":"532c900284f8ba05c607370704bbc976",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226380795,
-    "wof:lastmodified":1566610799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sekh Kuni",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

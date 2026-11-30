@@ -29,6 +29,12 @@
     "lbl:bbox":"89.12155,25.27221,89.16155,25.31221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123555705013: \"12c8db13-b0ca-4576-9dc2-e615572bfef9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8065064
+        "gn:id":8065064,
+        "ovtr:id":"12c8db13-b0ca-4576-9dc2-e615572bfef9"
     },
     "wof:country":"BD",
     "wof:geomhash":"2b567afc45cea3bf6884c9684c46477c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309935895,
-    "wof:lastmodified":1566609288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chakchaka",
     "wof:parent_id":1108694671,
     "wof:placetype":"locality",

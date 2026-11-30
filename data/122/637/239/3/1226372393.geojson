@@ -29,6 +29,12 @@
     "lbl:bbox":"88.90786,24.81563,88.94786,24.85563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764070196306: \"5faf2a30-8552-471b-a6ce-15cdd6eddfff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210028
+        "gn:id":1210028,
+        "ovtr:id":"5faf2a30-8552-471b-a6ce-15cdd6eddfff"
     },
     "wof:country":"BD",
     "wof:geomhash":"39994dd8a8a358a488010d17409e6468",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226372393,
-    "wof:lastmodified":1566610739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barunkandi",
     "wof:parent_id":421191663,
     "wof:placetype":"locality",

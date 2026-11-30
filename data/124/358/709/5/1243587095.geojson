@@ -29,6 +29,12 @@
     "lbl:bbox":"89.9644,22.97303,90.0044,23.01303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932469622411: \"282aaf8a-7ed7-43b9-aa40-76cf4b2324d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1196954
+        "gn:id":1196954,
+        "ovtr:id":"282aaf8a-7ed7-43b9-aa40-76cf4b2324d1"
     },
     "wof:country":"BD",
     "wof:geomhash":"f6e9bb1418a890af888b4da81283ff9a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243587095,
-    "wof:lastmodified":1566609684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotwalipara",
     "wof:parent_id":421194867,
     "wof:placetype":"locality",

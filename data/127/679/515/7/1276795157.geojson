@@ -29,6 +29,12 @@
     "lbl:bbox":"90.38156,22.73683,90.42156,22.77683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364320732068: \"2f725d85-c7d3-4d95-b4f4-739d86f9e566\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1201794
+        "gn:id":1201794,
+        "ovtr:id":"2f725d85-c7d3-4d95-b4f4-739d86f9e566"
     },
     "wof:country":"BD",
     "wof:geomhash":"bfbf4b99dbfb7f65a822b5d18cb42fd5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276795157,
-    "wof:lastmodified":1566607496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Habinagar",
     "wof:parent_id":421187745,
     "wof:placetype":"locality",

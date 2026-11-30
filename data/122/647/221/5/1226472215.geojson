@@ -29,6 +29,12 @@
     "lbl:bbox":"89.61542,22.73714,89.65542,22.77714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492627264003: \"19a02694-b3ce-45fd-a963-a1e5d578a586\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1196379
+        "gn:id":1196379,
+        "ovtr:id":"19a02694-b3ce-45fd-a963-a1e5d578a586"
     },
     "wof:country":"BD",
     "wof:geomhash":"35320781d42aa7f7619942cb0c525c70",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226472215,
-    "wof:lastmodified":1566610605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lakhpur",
     "wof:parent_id":421187747,
     "wof:placetype":"locality",

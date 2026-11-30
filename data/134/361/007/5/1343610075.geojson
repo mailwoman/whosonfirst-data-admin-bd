@@ -29,6 +29,12 @@
     "lbl:bbox":"90.79197,23.12782,90.83197,23.16782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8238422092822: \"8acd7088-8b82-4684-808b-a97b7558b344\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1192983
+        "gn:id":1192983,
+        "ovtr:id":"8acd7088-8b82-4684-808b-a97b7558b344"
     },
     "wof:country":"BD",
     "wof:geomhash":"c24618bde2b459039c165d7a15fd087e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343610075,
-    "wof:lastmodified":1566606479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Noapara",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

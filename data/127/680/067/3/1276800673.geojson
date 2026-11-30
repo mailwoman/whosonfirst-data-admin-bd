@@ -29,6 +29,12 @@
     "lbl:bbox":"89.84667,24.21333,89.88667,24.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418558926362: \"4f265233-03e8-40ee-a9d8-e437d21af5dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1190996
+        "gn:id":1190996,
+        "ovtr:id":"4f265233-03e8-40ee-a9d8-e437d21af5dc"
     },
     "wof:country":"BD",
     "wof:geomhash":"070431a82d6ab2a7f9452b164fec98e2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276800673,
-    "wof:lastmodified":1566607124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porabari",
     "wof:parent_id":421185471,
     "wof:placetype":"locality",

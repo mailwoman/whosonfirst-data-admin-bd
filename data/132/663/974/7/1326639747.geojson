@@ -26,6 +26,12 @@
     "lbl:bbox":"91.43,22.43,91.47,22.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440283309279: \"3ddcb708-f276-4706-82b8-70131959cecb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1212209
+        "gn:id":1212209,
+        "ovtr:id":"3ddcb708-f276-4706-82b8-70131959cecb"
     },
     "wof:country":"BD",
     "wof:geomhash":"ffd940d9f553603eebde8087e7092956",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1326639747,
-    "wof:lastmodified":1566606158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azimpur",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

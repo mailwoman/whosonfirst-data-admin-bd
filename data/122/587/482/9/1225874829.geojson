@@ -29,6 +29,12 @@
     "lbl:bbox":"90.03519,24.07195,90.07519,24.11195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896867521358: \"d5d943eb-5979-450a-b038-d0eb394da109\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1209358
+        "gn:id":1209358,
+        "ovtr:id":"d5d943eb-5979-450a-b038-d0eb394da109"
     },
     "wof:country":"BD",
     "wof:geomhash":"3cc51766580ebef9dad98548b47b4cfa",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225874829,
-    "wof:lastmodified":1566610508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhadgram",
     "wof:parent_id":421185471,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"92.11784,21.13105,92.15784,21.17105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703914213079: \"547b71e5-bf28-45e0-8fdc-901d5ffcdaa4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6416954
+        "gn:id":6416954,
+        "ovtr:id":"547b71e5-bf28-45e0-8fdc-901d5ffcdaa4"
     },
     "wof:country":"BD",
     "wof:geomhash":"d809973e687b2b8edcb5a83fa5772e08",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193066121,
-    "wof:lastmodified":1566608316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mochakhola",
     "wof:parent_id":421205057,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"88.55113,26.14788,88.59113,26.18788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166629254730: \"7af90292-6edc-42ec-bdda-e62efd1c25df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7104940
+        "gn:id":7104940,
+        "ovtr:id":"7af90292-6edc-42ec-bdda-e62efd1c25df"
     },
     "wof:country":"BD",
     "wof:geomhash":"53457c39e5e7e5b40af0ce9c299bff13",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293030923,
-    "wof:lastmodified":1566606924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baniyapara",
     "wof:parent_id":1108694697,
     "wof:placetype":"locality",

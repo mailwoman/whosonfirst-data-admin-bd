@@ -29,6 +29,12 @@
     "lbl:bbox":"88.72343,25.62634,88.76343,25.66634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383348585234: \"4bc64bb6-c3fe-4f10-b65d-4414b1961b14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9257355
+        "gn:id":9257355,
+        "ovtr:id":"4bc64bb6-c3fe-4f10-b65d-4414b1961b14"
     },
     "wof:country":"BD",
     "wof:geomhash":"2243861b63272622c7ec35372f95a179",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326768035,
-    "wof:lastmodified":1566606100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aulia Pukur",
     "wof:parent_id":1108694671,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"88.53567,26.23212,88.57567,26.27212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423069618290: \"95e1df24-7026-4a5b-8743-de2ea79e2654\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7104604
+        "gn:id":7104604,
+        "ovtr:id":"95e1df24-7026-4a5b-8743-de2ea79e2654"
     },
     "wof:country":"BD",
     "wof:geomhash":"70704c6490c6674d04e2a1617be45353",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276370477,
-    "wof:lastmodified":1566607598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maidandighi",
     "wof:parent_id":1108694697,
     "wof:placetype":"locality",

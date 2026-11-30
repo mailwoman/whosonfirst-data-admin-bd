@@ -29,6 +29,12 @@
     "lbl:bbox":"90.7529,24.08818,90.7929,24.12818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239976956342: \"5474f554-7caa-4ae4-9db6-1343b30085be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1205693
+        "gn:id":1205693,
+        "ovtr:id":"5474f554-7caa-4ae4-9db6-1343b30085be"
     },
     "wof:country":"BD",
     "wof:geomhash":"0bad98eb4531f4dc1fc2acc4158fea0d",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1276472459,
-    "wof:lastmodified":1566607352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chula",
     "wof:parent_id":421169707,
     "wof:placetype":"locality",

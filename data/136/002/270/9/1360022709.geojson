@@ -29,6 +29,12 @@
     "lbl:bbox":"89.24569,24.34452,89.28569,24.38452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786874116919: \"7e53f8c1-d494-4e92-9b4b-691364af4a87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1207523
+        "gn:id":1207523,
+        "ovtr:id":"7e53f8c1-d494-4e92-9b4b-691364af4a87"
     },
     "wof:country":"BD",
     "wof:geomhash":"faccc3ad726936eac28195f0710203e4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360022709,
-    "wof:lastmodified":1566609216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chanchkair",
     "wof:parent_id":421182115,
     "wof:placetype":"locality",

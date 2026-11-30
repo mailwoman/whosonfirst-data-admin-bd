@@ -29,6 +29,12 @@
     "lbl:bbox":"89.99006,25.08433,90.03006,25.12433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772587907305: \"cd02aebb-35a2-4f70-b54d-ebf2f1a443ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1202852
+        "gn:id":1202852,
+        "ovtr:id":"cd02aebb-35a2-4f70-b54d-ebf2f1a443ef"
     },
     "wof:country":"BD",
     "wof:geomhash":"2e9f103da6a0371dbdd8b1075d873457",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276579983,
-    "wof:lastmodified":1566607306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garh Jaripa",
     "wof:parent_id":421190979,
     "wof:placetype":"locality",

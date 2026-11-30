@@ -29,6 +29,12 @@
     "lbl:bbox":"89.32905,24.43872,89.36905,24.47872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119347292031: \"a5f5bb61-cfc4-437a-a457-8c824e4a3216\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1208447
+        "gn:id":1208447,
+        "ovtr:id":"a5f5bb61-cfc4-437a-a457-8c824e4a3216"
     },
     "wof:country":"BD",
     "wof:geomhash":"8f3dd3a4a7e04b8430908a3371c727e7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309837485,
-    "wof:lastmodified":1566609239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binsara",
     "wof:parent_id":421201929,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"90.85951,23.19919,90.89951,23.23919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545872418877: \"d3bf5c51-5fe6-4473-b14b-5eca89388320\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1188601
+        "gn:id":1188601,
+        "ovtr:id":"d3bf5c51-5fe6-4473-b14b-5eca89388320"
     },
     "wof:country":"BD",
     "wof:geomhash":"9bed193443398ca30beaaea798ad44a6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326878727,
-    "wof:lastmodified":1566605968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarbbatara",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

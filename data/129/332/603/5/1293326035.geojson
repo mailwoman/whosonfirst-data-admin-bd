@@ -29,6 +29,12 @@
     "lbl:bbox":"90.67206,24.70533,90.71206,24.74533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573071408916: \"48ee83ae-c256-4ec2-bbd2-0e2ff03e6ffe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1189260
+        "gn:id":1189260,
+        "ovtr:id":"48ee83ae-c256-4ec2-bbd2-0e2ff03e6ffe"
     },
     "wof:country":"BD",
     "wof:geomhash":"2121def2d81cfd2fc9cf7e5e46211390",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293326035,
-    "wof:lastmodified":1566606941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahanati",
     "wof:parent_id":421185469,
     "wof:placetype":"locality",

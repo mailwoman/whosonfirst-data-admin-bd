@@ -29,6 +29,12 @@
     "lbl:bbox":"90.77398,23.09566,90.81398,23.13566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140637983777: \"b0699ee2-8f23-4544-a713-3cc5156b6c4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1198907
+        "gn:id":1198907,
+        "ovtr:id":"b0699ee2-8f23-4544-a713-3cc5156b6c4c"
     },
     "wof:country":"BD",
     "wof:geomhash":"aa1f63c71b3d53745b9615f79304e537",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243502895,
-    "wof:lastmodified":1566609680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamalkandi",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

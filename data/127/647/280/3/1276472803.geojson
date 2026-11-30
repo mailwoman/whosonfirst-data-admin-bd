@@ -29,6 +29,12 @@
     "lbl:bbox":"89.12314,25.18551,89.16314,25.22551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925175927196: \"8046725b-05a4-4919-bd57-daa314f1ac7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1193465
+        "gn:id":1193465,
+        "ovtr:id":"8046725b-05a4-4919-bd57-daa314f1ac7d"
     },
     "wof:country":"BD",
     "wof:geomhash":"c8406e219d8383cd3d0e003fb97305ec",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1276472803,
-    "wof:lastmodified":1566607351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nandigram",
     "wof:parent_id":1108694681,
     "wof:placetype":"locality",

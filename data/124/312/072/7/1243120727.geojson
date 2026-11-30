@@ -29,6 +29,12 @@
     "lbl:bbox":"90.78629,23.3251,90.82629,23.3651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312410064730: \"0cb17b76-4738-4d75-b3fb-7fc285aca0be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1201523
+        "gn:id":1201523,
+        "ovtr:id":"0cb17b76-4738-4d75-b3fb-7fc285aca0be"
     },
     "wof:country":"BD",
     "wof:geomhash":"0e16ae0919dcbf05e8aa0df0fcb41456",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243120727,
-    "wof:lastmodified":1566609641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haridaspara",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

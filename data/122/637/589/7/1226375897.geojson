@@ -29,6 +29,12 @@
     "lbl:bbox":"90.41924,23.65231,90.45924,23.69231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185210205025: \"503e3dd3-605e-4b34-840d-352a598af447\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1203871
+        "gn:id":1203871,
+        "ovtr:id":"503e3dd3-605e-4b34-840d-352a598af447"
     },
     "wof:country":"BD",
     "wof:geomhash":"6b21bed765411d26d829525e1c0596ba",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226375897,
-    "wof:lastmodified":1566610721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doleswar",
     "wof:parent_id":421187803,
     "wof:placetype":"locality",

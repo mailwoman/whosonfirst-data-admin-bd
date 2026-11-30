@@ -29,6 +29,12 @@
     "lbl:bbox":"90.05604,24.00326,90.09604,24.04326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193737523242: \"62e2c5f8-b73f-4cfa-a379-04a6773d8d45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1205704
+        "gn:id":1205704,
+        "ovtr:id":"62e2c5f8-b73f-4cfa-a379-04a6773d8d45"
     },
     "wof:country":"BD",
     "wof:geomhash":"074bf80fe6e8834975cdf50a948fe4ba",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276262715,
-    "wof:lastmodified":1566607096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chouhat",
     "wof:parent_id":421187803,
     "wof:placetype":"locality",

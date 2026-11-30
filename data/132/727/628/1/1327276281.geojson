@@ -29,6 +29,12 @@
     "lbl:bbox":"90.66333,23.31333,90.70333,23.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949111300862: \"f3434b34-37a0-407d-9b5c-c24af66e6ebe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1193937
+        "gn:id":1193937,
+        "ovtr:id":"f3434b34-37a0-407d-9b5c-c24af66e6ebe"
     },
     "wof:country":"BD",
     "wof:geomhash":"7883ada4faddffcad7232da6e6fe0838",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327276281,
-    "wof:lastmodified":1566606238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Munsubdi",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

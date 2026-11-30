@@ -29,6 +29,12 @@
     "lbl:bbox":"91.24814,24.84986,91.28814,24.88986",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724597178973: \"c0e6f66c-fc88-4c22-bb67-032f74eafc4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1209055
+        "gn:id":1209055,
+        "ovtr:id":"c0e6f66c-fc88-4c22-bb67-032f74eafc4b"
     },
     "wof:country":"BD",
     "wof:geomhash":"866a23ad77d3696351222f413be33b70",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259720961,
-    "wof:lastmodified":1566610245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhatipara",
     "wof:parent_id":421201931,
     "wof:placetype":"locality",

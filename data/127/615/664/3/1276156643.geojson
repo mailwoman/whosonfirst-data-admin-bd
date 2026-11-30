@@ -29,6 +29,12 @@
     "lbl:bbox":"90.27739,24.68559,90.31739,24.72559",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841022255341: \"00bbd254-78d6-4579-a766-804a537a2b3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1193028
+        "gn:id":1193028,
+        "ovtr:id":"00bbd254-78d6-4579-a766-804a537a2b3b"
     },
     "wof:country":"BD",
     "wof:geomhash":"197ffa9ab1a3a50c352c129e73a4568d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276156643,
-    "wof:lastmodified":1566607422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nayabila",
     "wof:parent_id":421185469,
     "wof:placetype":"locality",

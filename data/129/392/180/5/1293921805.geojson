@@ -29,6 +29,12 @@
     "lbl:bbox":"90.95749,23.67257,90.99749,23.71257",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382160325805: \"75fcd72b-136e-4d8d-943a-01bc9e24a91d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1207193
+        "gn:id":1207193,
+        "ovtr:id":"75fcd72b-136e-4d8d-943a-01bc9e24a91d"
     },
     "wof:country":"BD",
     "wof:geomhash":"5322e0beaeaea9d54675f356382aee4d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293921805,
-    "wof:lastmodified":1566606891,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chapitala",
     "wof:parent_id":421187801,
     "wof:placetype":"locality",

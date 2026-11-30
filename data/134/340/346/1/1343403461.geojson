@@ -29,6 +29,12 @@
     "lbl:bbox":"92.28375,20.8144,92.32375,20.8544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212415048306: \"ac4a5aa1-835e-477f-9f0e-56d7dbbe5bb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7476528
+        "gn:id":7476528,
+        "ovtr:id":"ac4a5aa1-835e-477f-9f0e-56d7dbbe5bb5"
     },
     "wof:country":"BD",
     "wof:geomhash":"849b553d2a3c92826dcad869df69e07b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343403461,
-    "wof:lastmodified":1566606477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uttar Nowapara",
     "wof:parent_id":421205057,
     "wof:placetype":"locality",

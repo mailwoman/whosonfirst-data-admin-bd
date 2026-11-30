@@ -29,6 +29,12 @@
     "lbl:bbox":"90.46891,23.53845,90.50891,23.57845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423050170484: \"27826b16-5719-4bcc-8a94-cebac4405663\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11548550
+        "gn:id":11548550,
+        "ovtr:id":"27826b16-5719-4bcc-8a94-cebac4405663"
     },
     "wof:country":"BD",
     "wof:geomhash":"15ccce5fbf65ace4c0b7e96391f81f3b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343295411,
-    "wof:lastmodified":1566606622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candantala",
     "wof:parent_id":421205059,
     "wof:placetype":"locality",

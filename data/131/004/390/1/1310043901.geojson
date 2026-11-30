@@ -29,6 +29,12 @@
     "lbl:bbox":"90.84863,23.19307,90.88863,23.23307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963637311918: \"49346b93-5de6-4ec4-80f2-2f00ee070e48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1194136
+        "gn:id":1194136,
+        "ovtr:id":"49346b93-5de6-4ec4-80f2-2f00ee070e48"
     },
     "wof:country":"BD",
     "wof:geomhash":"b20f30e63ca759a524514dff658e9fd1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310043901,
-    "wof:lastmodified":1566608968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mollardahar",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.26789,24.44774,89.30789,24.48774",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828137658911: \"a3bf3ef0-827a-4cbc-ab1b-1f1debf7dbeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210060
+        "gn:id":1210060,
+        "ovtr:id":"a3bf3ef0-827a-4cbc-ab1b-1f1debf7dbeb"
     },
     "wof:country":"BD",
     "wof:geomhash":"81c7ce25ef8922f7e6641f7950fcf7a4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209944473,
-    "wof:lastmodified":1566608087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baruhas",
     "wof:parent_id":421201929,
     "wof:placetype":"locality",

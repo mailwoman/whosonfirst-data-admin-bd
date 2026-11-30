@@ -29,6 +29,12 @@
     "lbl:bbox":"90.65255,24.1321,90.69255,24.1721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097144666575: \"edb8079a-96ed-49da-8b78-8e584396d654\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1202690
+        "gn:id":1202690,
+        "ovtr:id":"edb8079a-96ed-49da-8b78-8e584396d654"
     },
     "wof:country":"BD",
     "wof:geomhash":"5b20b41384588718628134f3ffd15d4c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326560117,
-    "wof:lastmodified":1566605987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghagatia",
     "wof:parent_id":421203493,
     "wof:placetype":"locality",

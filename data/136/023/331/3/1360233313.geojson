@@ -29,6 +29,12 @@
     "lbl:bbox":"90.77903,23.13483,90.81903,23.17483",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308800335318: \"729c17da-6ca5-4be7-bd30-4fa70975b306\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1191496
+        "gn:id":1191496,
+        "ovtr:id":"729c17da-6ca5-4be7-bd30-4fa70975b306"
     },
     "wof:country":"BD",
     "wof:geomhash":"a0fcb9bae74a0242ded844f1006fd0c1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360233313,
-    "wof:lastmodified":1566609027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paikpara",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

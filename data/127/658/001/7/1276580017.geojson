@@ -29,6 +29,12 @@
     "lbl:bbox":"88.46511,25.81758,88.50511,25.85758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489756570432: \"45fc0cff-58d9-4d7f-a6be-913fafd3e179\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1200723
+        "gn:id":1200723,
+        "ovtr:id":"45fc0cff-58d9-4d7f-a6be-913fafd3e179"
     },
     "wof:country":"BD",
     "wof:geomhash":"693585270695e74340e959efcfdf90d5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276580017,
-    "wof:lastmodified":1566607231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isania",
     "wof:parent_id":1108694671,
     "wof:placetype":"locality",

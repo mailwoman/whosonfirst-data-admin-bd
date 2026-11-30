@@ -29,6 +29,12 @@
     "lbl:bbox":"88.92336,25.89724,88.96336,25.93724",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046641348580: \"83032869-00be-4b59-a69a-19329eb219d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1191642
+        "gn:id":1191642,
+        "ovtr:id":"83032869-00be-4b59-a69a-19329eb219d7"
     },
     "wof:country":"BD",
     "wof:geomhash":"01e4a4c5457449f8515890d27dce27d7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276800823,
-    "wof:lastmodified":1566607107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pachapukur",
     "wof:parent_id":1108694695,
     "wof:placetype":"locality",

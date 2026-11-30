@@ -26,6 +26,12 @@
     "lbl:bbox":"90.26293,22.25741,90.30293,22.29741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903744262001: \"8720c45b-c33c-49a5-80eb-0b6ed5d1a31f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1194793
+        "gn:id":1194793,
+        "ovtr:id":"8720c45b-c33c-49a5-80eb-0b6ed5d1a31f"
     },
     "wof:country":"BD",
     "wof:geomhash":"9c75277c12838a2c651d607ad1a33e47",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242707667,
-    "wof:lastmodified":1566609732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malichania",
     "wof:parent_id":421169845,
     "wof:placetype":"locality",

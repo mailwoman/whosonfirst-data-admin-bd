@@ -29,6 +29,12 @@
     "lbl:bbox":"89.84571,22.8323,89.88571,22.8723",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855737897839: \"13e7b1fd-1cfd-4418-bfc0-ad842cc48c9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1210728
+        "gn:id":1210728,
+        "ovtr:id":"13e7b1fd-1cfd-4418-bfc0-ad842cc48c9f"
     },
     "wof:country":"BD",
     "wof:geomhash":"c2b4c41aac1b2d8249a0555e3cb48e33",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327060093,
-    "wof:lastmodified":1566605859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barabaria",
     "wof:parent_id":421194867,
     "wof:placetype":"locality",

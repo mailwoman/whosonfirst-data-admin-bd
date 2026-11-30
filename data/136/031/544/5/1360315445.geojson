@@ -29,6 +29,12 @@
     "lbl:bbox":"90.31639,23.82868,90.35639,23.86868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436118097424: \"f3761e4a-295a-4e24-a8cb-680ee0d5c530\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1208423
+        "gn:id":1208423,
+        "ovtr:id":"f3761e4a-295a-4e24-a8cb-680ee0d5c530"
     },
     "wof:country":"BD",
     "wof:geomhash":"27f71e42eb24702e3455a74057d1a480",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360315445,
-    "wof:lastmodified":1566609072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biralia",
     "wof:parent_id":421187803,
     "wof:placetype":"locality",

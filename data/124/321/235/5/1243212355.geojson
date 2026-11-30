@@ -29,6 +29,12 @@
     "lbl:bbox":"90.73544,23.32215,90.77544,23.36215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990327232511: \"9c33edfb-91a5-471b-93fc-c92ea8897abb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1204145
+        "gn:id":1204145,
+        "ovtr:id":"9c33edfb-91a5-471b-93fc-c92ea8897abb"
     },
     "wof:country":"BD",
     "wof:geomhash":"0c3f850d5f67a4f57fe0343bdaadb45d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243212355,
-    "wof:lastmodified":1566609934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhuliyaura",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

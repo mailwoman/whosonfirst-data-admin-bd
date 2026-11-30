@@ -26,6 +26,12 @@
     "lbl:bbox":"89.94931,22.15201,89.98931,22.19201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391436895307: \"ddd2a130-bfab-46dd-8ae9-1378b7cb2941\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1210324,
+        "ovtr:id":"ddd2a130-bfab-46dd-8ae9-1378b7cb2941",
         "wk:page":"Bara_Nachnapara"
     },
     "wof:country":"BD",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310039107,
-    "wof:lastmodified":1566608964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nachnapara",
     "wof:parent_id":421176043,
     "wof:placetype":"locality",

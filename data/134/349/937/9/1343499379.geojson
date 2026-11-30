@@ -29,6 +29,12 @@
     "lbl:bbox":"90.8977,23.24645,90.9377,23.28645",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731736881338: \"2acd02ab-84b6-4562-8beb-1a06ad854ef4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1200833
+        "gn:id":1200833,
+        "ovtr:id":"2acd02ab-84b6-4562-8beb-1a06ad854ef4"
     },
     "wof:country":"BD",
     "wof:geomhash":"deef8a3f37c43f09b0c5b818fdd23d24",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343499379,
-    "wof:lastmodified":1566606450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ichhapura",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

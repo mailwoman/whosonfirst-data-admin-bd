@@ -13,6 +13,12 @@
     "lbl:bbox":"91.95006,23.08787,91.99006,23.12787",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213193023599: \"6d6f34bb-a7c1-4e21-b10d-5acc2d9325b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":8.0,
@@ -53,6 +59,7 @@
     "wof:concordances":{
         "gn:id":1185252,
         "gp:id":29085329,
+        "ovtr:id":"6d6f34bb-a7c1-4e21-b10d-5acc2d9325b5",
         "qs_pg:id":519307
     },
     "wof:country":"BD",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":421199925,
-    "wof:lastmodified":1566609390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalachhari",
     "wof:parent_id":1108694683,
     "wof:placetype":"locality",

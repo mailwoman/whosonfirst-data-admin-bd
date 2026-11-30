@@ -29,6 +29,12 @@
     "lbl:bbox":"90.63636,24.39982,90.67636,24.43982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882529284697: \"a58f14df-83f6-44a6-8914-206f57946698\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1204277
+        "gn:id":1204277,
+        "ovtr:id":"a58f14df-83f6-44a6-8914-206f57946698"
     },
     "wof:country":"BD",
     "wof:geomhash":"618ab9635a5f6554eca010acdc938bba",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260110405,
-    "wof:lastmodified":1566608569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhekia",
     "wof:parent_id":421170483,
     "wof:placetype":"locality",

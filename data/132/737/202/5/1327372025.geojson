@@ -29,6 +29,12 @@
     "lbl:bbox":"90.76333,23.16333,90.80333,23.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827197482791: \"495e8979-46d2-4214-8322-491f5e89391a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1204903
+        "gn:id":1204903,
+        "ovtr:id":"495e8979-46d2-4214-8322-491f5e89391a"
     },
     "wof:country":"BD",
     "wof:geomhash":"3b8b6288822b6a88f0d75a294e1c3096",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327372025,
-    "wof:lastmodified":1566605884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Datta Solla",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

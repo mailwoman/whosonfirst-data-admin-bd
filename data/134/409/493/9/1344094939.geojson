@@ -29,6 +29,12 @@
     "lbl:bbox":"90.76807,23.20952,90.80807,23.24952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448351424912: \"211503da-a875-457e-9d25-73b8d05744f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1194978
+        "gn:id":1194978,
+        "ovtr:id":"211503da-a875-457e-9d25-73b8d05744f6"
     },
     "wof:country":"BD",
     "wof:geomhash":"fb67d3621befb69755dec38cf57e37a8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344094939,
-    "wof:lastmodified":1566606387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manihar",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",

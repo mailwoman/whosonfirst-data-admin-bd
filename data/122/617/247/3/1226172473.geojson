@@ -29,6 +29,12 @@
     "lbl:bbox":"90.12941,24.93791,90.16941,24.97791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124224504032: \"297a67ed-58a2-4b68-b42b-ce2e371b6989\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1211038
+        "gn:id":1211038,
+        "ovtr:id":"297a67ed-58a2-4b68-b42b-ce2e371b6989"
     },
     "wof:country":"BD",
     "wof:geomhash":"de1ec292d56ad05328c2a90e8b354853",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226172473,
-    "wof:lastmodified":1566610297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baneswardi",
     "wof:parent_id":421190979,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"89.65994,22.84679,89.69994,22.88679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281713045078: \"52a5e487-cc1c-4f0d-9163-ea182c2a52c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1188087
+        "gn:id":1188087,
+        "ovtr:id":"52a5e487-cc1c-4f0d-9163-ea182c2a52c0"
     },
     "wof:country":"BD",
     "wof:geomhash":"048308d567525dbce550122f666eaa88",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327467203,
-    "wof:lastmodified":1566606083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siali",
     "wof:parent_id":421187747,
     "wof:placetype":"locality",

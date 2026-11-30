@@ -30,6 +30,12 @@
     "lbl:bbox":"90.66333,23.19667,90.70333,23.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745689914502: \"9dea62c8-637a-4539-9260-09b410ff130c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1195665
+        "gn:id":1195665,
+        "ovtr:id":"9dea62c8-637a-4539-9260-09b410ff130c"
     },
     "wof:country":"BD",
     "wof:geomhash":"3fe3b2d27cca2552737f39a07023ecc4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343304231,
-    "wof:lastmodified":1566606292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahadeb Gachhtala",
     "wof:parent_id":1108694669,
     "wof:placetype":"locality",
