@@ -191,7 +191,7 @@
         "iso:code":"BD-F",
         "iso:id":"BD-F",
         "unlc:id":"BD-55",
-        "wd:id":"Q402021"
+        "wd:id":"Q876023"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"BD",
@@ -213,7 +213,7 @@
     "wof:lang_x_spoken":[
         "ben"
     ],
-    "wof:lastmodified":1695884795,
+    "wof:lastmodified":1796136281,
     "wof:name":"Rangpur",
     "wof:parent_id":85632475,
     "wof:placetype":"region",
